@@ -1,0 +1,20 @@
+name: urbanclimate
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy=1.26.4
+  - pandas=2.3.1
+  - matplotlib=3.10.5
+  - netCDF4=1.7.2
+  - scipy=1.15.2
+  - xarray>=2024.0
+  - cartopy
+  - shapely>=2.0
+  - rioxarray>=0.19
+  - h5py
+  - pillow
+  - pip
+  - pip:
+    - wrf-python==1.4.0

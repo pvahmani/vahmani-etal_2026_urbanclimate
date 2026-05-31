@@ -1,0 +1,2305 @@
+scenario,scenario_label,variable,units,hour_pdt,diurnal_mean,diurnal_std
+7b,Current Urban (7b),T2,°C,0,296.232941,1.323202
+7b,Current Urban (7b),T2,°C,1,295.914856,1.34326
+7b,Current Urban (7b),T2,°C,2,295.608185,1.388424
+7b,Current Urban (7b),T2,°C,3,295.327789,1.416623
+7b,Current Urban (7b),T2,°C,4,295.160126,1.469902
+7b,Current Urban (7b),T2,°C,5,295.151001,1.498472
+7b,Current Urban (7b),T2,°C,6,295.300629,1.461409
+7b,Current Urban (7b),T2,°C,7,295.996246,1.2584
+7b,Current Urban (7b),T2,°C,8,297.417297,1.17855
+7b,Current Urban (7b),T2,°C,9,299.592957,1.294824
+7b,Current Urban (7b),T2,°C,10,301.647552,1.536683
+7b,Current Urban (7b),T2,°C,11,303.623718,1.937437
+7b,Current Urban (7b),T2,°C,12,304.893433,2.345136
+7b,Current Urban (7b),T2,°C,13,305.611511,2.731128
+7b,Current Urban (7b),T2,°C,14,305.774261,2.997309
+7b,Current Urban (7b),T2,°C,15,305.274414,3.22617
+7b,Current Urban (7b),T2,°C,16,304.551361,3.276523
+7b,Current Urban (7b),T2,°C,17,303.807922,3.124153
+7b,Current Urban (7b),T2,°C,18,302.642609,2.8313
+7b,Current Urban (7b),T2,°C,19,301.242401,2.464707
+7b,Current Urban (7b),T2,°C,20,299.563751,2.101388
+7b,Current Urban (7b),T2,°C,21,298.401306,1.750476
+7b,Current Urban (7b),T2,°C,22,297.618896,1.524263
+7b,Current Urban (7b),T2,°C,23,297.099884,1.385354
+7b,Current Urban (7b),TSK,°C,0,293.236511,1.533251
+7b,Current Urban (7b),TSK,°C,1,292.782104,1.557129
+7b,Current Urban (7b),TSK,°C,2,292.328278,1.555005
+7b,Current Urban (7b),TSK,°C,3,291.937469,1.563777
+7b,Current Urban (7b),TSK,°C,4,291.703491,1.606043
+7b,Current Urban (7b),TSK,°C,5,291.574738,1.647699
+7b,Current Urban (7b),TSK,°C,6,291.775238,1.567788
+7b,Current Urban (7b),TSK,°C,7,296.170441,1.262733
+7b,Current Urban (7b),TSK,°C,8,300.919769,1.318193
+7b,Current Urban (7b),TSK,°C,9,305.772614,1.538127
+7b,Current Urban (7b),TSK,°C,10,310.04129,1.860497
+7b,Current Urban (7b),TSK,°C,11,313.211731,2.352488
+7b,Current Urban (7b),TSK,°C,12,315.303711,2.69145
+7b,Current Urban (7b),TSK,°C,13,316.264862,2.949148
+7b,Current Urban (7b),TSK,°C,14,315.694031,3.167881
+7b,Current Urban (7b),TSK,°C,15,313.907288,3.236962
+7b,Current Urban (7b),TSK,°C,16,311.919342,3.049271
+7b,Current Urban (7b),TSK,°C,17,309.565521,2.811256
+7b,Current Urban (7b),TSK,°C,18,306.32074,2.517401
+7b,Current Urban (7b),TSK,°C,19,302.542694,2.150136
+7b,Current Urban (7b),TSK,°C,20,298.13623,2.06184
+7b,Current Urban (7b),TSK,°C,21,296.216309,1.802435
+7b,Current Urban (7b),TSK,°C,22,294.985443,1.630574
+7b,Current Urban (7b),TSK,°C,23,294.246735,1.530303
+7b,Current Urban (7b),HFX,W m⁻²,0,-1.982495,15.333399
+7b,Current Urban (7b),HFX,W m⁻²,1,-2.485732,15.757666
+7b,Current Urban (7b),HFX,W m⁻²,2,-1.451424,15.131279
+7b,Current Urban (7b),HFX,W m⁻²,3,-0.44584,15.298035
+7b,Current Urban (7b),HFX,W m⁻²,4,2.620409,19.063412
+7b,Current Urban (7b),HFX,W m⁻²,5,9.825021,26.53825
+7b,Current Urban (7b),HFX,W m⁻²,6,17.267246,33.730362
+7b,Current Urban (7b),HFX,W m⁻²,7,47.368416,41.068108
+7b,Current Urban (7b),HFX,W m⁻²,8,114.300461,45.439983
+7b,Current Urban (7b),HFX,W m⁻²,9,202.714355,51.468285
+7b,Current Urban (7b),HFX,W m⁻²,10,294.073669,61.45644
+7b,Current Urban (7b),HFX,W m⁻²,11,373.583984,73.918106
+7b,Current Urban (7b),HFX,W m⁻²,12,443.630035,84.643608
+7b,Current Urban (7b),HFX,W m⁻²,13,485.37796,87.288864
+7b,Current Urban (7b),HFX,W m⁻²,14,479.562469,98.880844
+7b,Current Urban (7b),HFX,W m⁻²,15,433.452209,99.790909
+7b,Current Urban (7b),HFX,W m⁻²,16,365.758728,86.016129
+7b,Current Urban (7b),HFX,W m⁻²,17,276.257111,71.811356
+7b,Current Urban (7b),HFX,W m⁻²,18,161.415985,51.337395
+7b,Current Urban (7b),HFX,W m⁻²,19,66.798866,35.938583
+7b,Current Urban (7b),HFX,W m⁻²,20,15.212905,26.059246
+7b,Current Urban (7b),HFX,W m⁻²,21,7.407846,21.070702
+7b,Current Urban (7b),HFX,W m⁻²,22,3.135695,17.062799
+7b,Current Urban (7b),HFX,W m⁻²,23,0.286629,14.923924
+7b,Current Urban (7b),LH,W m⁻²,0,0.446114,1.813139
+7b,Current Urban (7b),LH,W m⁻²,1,0.345383,1.907765
+7b,Current Urban (7b),LH,W m⁻²,2,0.228833,1.973898
+7b,Current Urban (7b),LH,W m⁻²,3,0.124429,1.982244
+7b,Current Urban (7b),LH,W m⁻²,4,0.015657,2.096674
+7b,Current Urban (7b),LH,W m⁻²,5,-0.068045,2.091748
+7b,Current Urban (7b),LH,W m⁻²,6,0.599612,2.136747
+7b,Current Urban (7b),LH,W m⁻²,7,15.357468,10.810843
+7b,Current Urban (7b),LH,W m⁻²,8,34.878452,22.819818
+7b,Current Urban (7b),LH,W m⁻²,9,52.829868,34.635414
+7b,Current Urban (7b),LH,W m⁻²,10,67.929947,45.226471
+7b,Current Urban (7b),LH,W m⁻²,11,78.21669,53.046234
+7b,Current Urban (7b),LH,W m⁻²,12,84.070717,57.711693
+7b,Current Urban (7b),LH,W m⁻²,13,85.636215,59.191956
+7b,Current Urban (7b),LH,W m⁻²,14,82.486801,57.693733
+7b,Current Urban (7b),LH,W m⁻²,15,75.842537,52.926476
+7b,Current Urban (7b),LH,W m⁻²,16,67.610855,46.025558
+7b,Current Urban (7b),LH,W m⁻²,17,56.806564,37.895256
+7b,Current Urban (7b),LH,W m⁻²,18,41.259903,27.001995
+7b,Current Urban (7b),LH,W m⁻²,19,21.958879,13.733709
+7b,Current Urban (7b),LH,W m⁻²,20,1.946229,2.157411
+7b,Current Urban (7b),LH,W m⁻²,21,1.116594,2.052915
+7b,Current Urban (7b),LH,W m⁻²,22,0.832403,1.895647
+7b,Current Urban (7b),LH,W m⁻²,23,0.655762,1.677094
+7b,Current Urban (7b),GRDFLX,W m⁻²,0,44.132412,13.158931
+7b,Current Urban (7b),GRDFLX,W m⁻²,1,42.451839,13.207781
+7b,Current Urban (7b),GRDFLX,W m⁻²,2,42.269054,12.288666
+7b,Current Urban (7b),GRDFLX,W m⁻²,3,41.814613,12.043625
+7b,Current Urban (7b),GRDFLX,W m⁻²,4,39.72126,13.074903
+7b,Current Urban (7b),GRDFLX,W m⁻²,5,36.786869,13.820091
+7b,Current Urban (7b),GRDFLX,W m⁻²,6,26.77235,12.172415
+7b,Current Urban (7b),GRDFLX,W m⁻²,7,-60.390293,20.339258
+7b,Current Urban (7b),GRDFLX,W m⁻²,8,-127.974144,38.707333
+7b,Current Urban (7b),GRDFLX,W m⁻²,9,-173.653763,51.7682
+7b,Current Urban (7b),GRDFLX,W m⁻²,10,-202.073395,60.991646
+7b,Current Urban (7b),GRDFLX,W m⁻²,11,-211.248459,68.172836
+7b,Current Urban (7b),GRDFLX,W m⁻²,12,-205.989502,68.613937
+7b,Current Urban (7b),GRDFLX,W m⁻²,13,-190.000198,64.070107
+7b,Current Urban (7b),GRDFLX,W m⁻²,14,-161.681442,63.41095
+7b,Current Urban (7b),GRDFLX,W m⁻²,15,-125.612663,56.829628
+7b,Current Urban (7b),GRDFLX,W m⁻²,16,-98.965195,46.000496
+7b,Current Urban (7b),GRDFLX,W m⁻²,17,-71.480835,36.074699
+7b,Current Urban (7b),GRDFLX,W m⁻²,18,-29.794098,28.263309
+7b,Current Urban (7b),GRDFLX,W m⁻²,19,15.063416,18.232168
+7b,Current Urban (7b),GRDFLX,W m⁻²,20,60.60907,16.008415
+7b,Current Urban (7b),GRDFLX,W m⁻²,21,52.602734,13.409973
+7b,Current Urban (7b),GRDFLX,W m⁻²,22,47.93858,12.470854
+7b,Current Urban (7b),GRDFLX,W m⁻²,23,45.106777,12.167583
+7b,Current Urban (7b),SWDNB,W m⁻²,0,0.0,0.0
+7b,Current Urban (7b),SWDNB,W m⁻²,1,0.0,0.0
+7b,Current Urban (7b),SWDNB,W m⁻²,2,0.0,0.0
+7b,Current Urban (7b),SWDNB,W m⁻²,3,0.0,0.0
+7b,Current Urban (7b),SWDNB,W m⁻²,4,0.0,0.0
+7b,Current Urban (7b),SWDNB,W m⁻²,5,0.0,0.0
+7b,Current Urban (7b),SWDNB,W m⁻²,6,13.170532,1.716502
+7b,Current Urban (7b),SWDNB,W m⁻²,7,186.300323,11.128853
+7b,Current Urban (7b),SWDNB,W m⁻²,8,392.368286,18.094278
+7b,Current Urban (7b),SWDNB,W m⁻²,9,596.304932,20.063835
+7b,Current Urban (7b),SWDNB,W m⁻²,10,773.811646,19.949238
+7b,Current Urban (7b),SWDNB,W m⁻²,11,905.535095,27.709141
+7b,Current Urban (7b),SWDNB,W m⁻²,12,992.182739,26.998951
+7b,Current Urban (7b),SWDNB,W m⁻²,13,1023.731201,18.99238
+7b,Current Urban (7b),SWDNB,W m⁻²,14,969.901245,56.850147
+7b,Current Urban (7b),SWDNB,W m⁻²,15,849.965759,62.165913
+7b,Current Urban (7b),SWDNB,W m⁻²,16,721.262756,35.399853
+7b,Current Urban (7b),SWDNB,W m⁻²,17,567.306458,18.301516
+7b,Current Urban (7b),SWDNB,W m⁻²,18,365.512054,24.002918
+7b,Current Urban (7b),SWDNB,W m⁻²,19,164.433548,10.893503
+7b,Current Urban (7b),SWDNB,W m⁻²,20,4.001167,1.25369
+7b,Current Urban (7b),SWDNB,W m⁻²,21,0.0,0.0
+7b,Current Urban (7b),SWDNB,W m⁻²,22,0.0,0.0
+7b,Current Urban (7b),SWDNB,W m⁻²,23,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,0,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,1,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,2,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,3,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,4,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,5,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,6,2.31016,0.545855
+7b,Current Urban (7b),SWUPB,W m⁻²,7,31.239744,6.355401
+7b,Current Urban (7b),SWUPB,W m⁻²,8,63.107052,13.925873
+7b,Current Urban (7b),SWUPB,W m⁻²,9,93.110405,21.550074
+7b,Current Urban (7b),SWUPB,W m⁻²,10,119.024025,28.18417
+7b,Current Urban (7b),SWUPB,W m⁻²,11,138.165588,33.828758
+7b,Current Urban (7b),SWUPB,W m⁻²,12,150.020782,36.68924
+7b,Current Urban (7b),SWUPB,W m⁻²,13,153.299881,37.341301
+7b,Current Urban (7b),SWUPB,W m⁻²,14,146.538177,38.015308
+7b,Current Urban (7b),SWUPB,W m⁻²,15,129.438583,34.266258
+7b,Current Urban (7b),SWUPB,W m⁻²,16,110.842636,27.083069
+7b,Current Urban (7b),SWUPB,W m⁻²,17,88.368141,20.204908
+7b,Current Urban (7b),SWUPB,W m⁻²,18,58.470573,13.159349
+7b,Current Urban (7b),SWUPB,W m⁻²,19,27.413239,5.542544
+7b,Current Urban (7b),SWUPB,W m⁻²,20,0.689473,0.234011
+7b,Current Urban (7b),SWUPB,W m⁻²,21,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,22,0.0,0.0
+7b,Current Urban (7b),SWUPB,W m⁻²,23,0.0,0.0
+7b,Current Urban (7b),LWDNB,W m⁻²,0,351.552826,4.947278
+7b,Current Urban (7b),LWDNB,W m⁻²,1,350.285645,4.908372
+7b,Current Urban (7b),LWDNB,W m⁻²,2,349.211639,4.928501
+7b,Current Urban (7b),LWDNB,W m⁻²,3,348.118744,5.012803
+7b,Current Urban (7b),LWDNB,W m⁻²,4,348.151825,6.220856
+7b,Current Urban (7b),LWDNB,W m⁻²,5,349.397247,6.832709
+7b,Current Urban (7b),LWDNB,W m⁻²,6,349.434387,6.426369
+7b,Current Urban (7b),LWDNB,W m⁻²,7,351.723145,6.893443
+7b,Current Urban (7b),LWDNB,W m⁻²,8,356.713257,6.393936
+7b,Current Urban (7b),LWDNB,W m⁻²,9,363.654602,5.672114
+7b,Current Urban (7b),LWDNB,W m⁻²,10,371.82312,6.041372
+7b,Current Urban (7b),LWDNB,W m⁻²,11,379.153351,7.511823
+7b,Current Urban (7b),LWDNB,W m⁻²,12,384.341949,9.220777
+7b,Current Urban (7b),LWDNB,W m⁻²,13,387.515137,10.53474
+7b,Current Urban (7b),LWDNB,W m⁻²,14,389.491425,13.009331
+7b,Current Urban (7b),LWDNB,W m⁻²,15,389.128448,14.278897
+7b,Current Urban (7b),LWDNB,W m⁻²,16,386.045776,14.096472
+7b,Current Urban (7b),LWDNB,W m⁻²,17,381.866333,12.900719
+7b,Current Urban (7b),LWDNB,W m⁻²,18,377.915314,12.251499
+7b,Current Urban (7b),LWDNB,W m⁻²,19,372.608856,10.412476
+7b,Current Urban (7b),LWDNB,W m⁻²,20,366.79306,8.809652
+7b,Current Urban (7b),LWDNB,W m⁻²,21,362.2995,7.456509
+7b,Current Urban (7b),LWDNB,W m⁻²,22,359.773163,6.284228
+7b,Current Urban (7b),LWDNB,W m⁻²,23,357.837341,5.598648
+7b,Current Urban (7b),LWUPB,W m⁻²,0,413.864105,8.149744
+7b,Current Urban (7b),LWUPB,W m⁻²,1,411.471527,8.2719
+7b,Current Urban (7b),LWUPB,W m⁻²,2,409.30307,8.225975
+7b,Current Urban (7b),LWUPB,W m⁻²,3,407.341858,8.270823
+7b,Current Urban (7b),LWUPB,W m⁻²,4,406.156006,8.519485
+7b,Current Urban (7b),LWUPB,W m⁻²,5,405.67865,8.772486
+7b,Current Urban (7b),LWUPB,W m⁻²,6,405.564423,8.67171
+7b,Current Urban (7b),LWUPB,W m⁻²,7,428.202942,6.994627
+7b,Current Urban (7b),LWUPB,W m⁻²,8,454.812805,7.644807
+7b,Current Urban (7b),LWUPB,W m⁻²,9,483.512543,9.295691
+7b,Current Urban (7b),LWUPB,W m⁻²,10,510.713531,11.629171
+7b,Current Urban (7b),LWUPB,W m⁻²,11,531.905884,15.116821
+7b,Current Urban (7b),LWUPB,W m⁻²,12,546.194092,17.807713
+7b,Current Urban (7b),LWUPB,W m⁻²,13,553.522888,19.785049
+7b,Current Urban (7b),LWUPB,W m⁻²,14,550.836243,21.209587
+7b,Current Urban (7b),LWUPB,W m⁻²,15,539.360413,21.578274
+7b,Current Urban (7b),LWUPB,W m⁻²,16,526.037781,20.163332
+7b,Current Urban (7b),LWUPB,W m⁻²,17,511.515564,18.261345
+7b,Current Urban (7b),LWUPB,W m⁻²,18,491.83609,15.948524
+7b,Current Urban (7b),LWUPB,W m⁻²,19,469.278046,13.181493
+7b,Current Urban (7b),LWUPB,W m⁻²,20,443.628815,11.585295
+7b,Current Urban (7b),LWUPB,W m⁻²,21,431.265747,10.064192
+7b,Current Urban (7b),LWUPB,W m⁻²,22,424.536804,8.936917
+7b,Current Urban (7b),LWUPB,W m⁻²,23,419.933197,8.273727
+7b,Current Urban (7b),GLW,W m⁻²,0,351.552826,4.947278
+7b,Current Urban (7b),GLW,W m⁻²,1,350.285645,4.908372
+7b,Current Urban (7b),GLW,W m⁻²,2,349.211639,4.928501
+7b,Current Urban (7b),GLW,W m⁻²,3,348.118744,5.012803
+7b,Current Urban (7b),GLW,W m⁻²,4,348.151825,6.220856
+7b,Current Urban (7b),GLW,W m⁻²,5,349.397247,6.832709
+7b,Current Urban (7b),GLW,W m⁻²,6,349.434387,6.426369
+7b,Current Urban (7b),GLW,W m⁻²,7,351.723145,6.893443
+7b,Current Urban (7b),GLW,W m⁻²,8,356.713257,6.393936
+7b,Current Urban (7b),GLW,W m⁻²,9,363.654602,5.672114
+7b,Current Urban (7b),GLW,W m⁻²,10,371.82312,6.041372
+7b,Current Urban (7b),GLW,W m⁻²,11,379.153351,7.511823
+7b,Current Urban (7b),GLW,W m⁻²,12,384.341949,9.220777
+7b,Current Urban (7b),GLW,W m⁻²,13,387.515137,10.53474
+7b,Current Urban (7b),GLW,W m⁻²,14,389.491425,13.009331
+7b,Current Urban (7b),GLW,W m⁻²,15,389.128448,14.278897
+7b,Current Urban (7b),GLW,W m⁻²,16,386.045776,14.096472
+7b,Current Urban (7b),GLW,W m⁻²,17,381.866333,12.900719
+7b,Current Urban (7b),GLW,W m⁻²,18,377.915314,12.251499
+7b,Current Urban (7b),GLW,W m⁻²,19,372.608856,10.412476
+7b,Current Urban (7b),GLW,W m⁻²,20,366.79306,8.809652
+7b,Current Urban (7b),GLW,W m⁻²,21,362.2995,7.456509
+7b,Current Urban (7b),GLW,W m⁻²,22,359.773163,6.284228
+7b,Current Urban (7b),GLW,W m⁻²,23,357.837341,5.598648
+7b,Current Urban (7b),OLR,W m⁻²,0,286.298767,3.369242
+7b,Current Urban (7b),OLR,W m⁻²,1,284.30661,3.639539
+7b,Current Urban (7b),OLR,W m⁻²,2,282.848694,3.203341
+7b,Current Urban (7b),OLR,W m⁻²,3,283.562103,2.575533
+7b,Current Urban (7b),OLR,W m⁻²,4,282.667053,3.676947
+7b,Current Urban (7b),OLR,W m⁻²,5,280.705902,5.148225
+7b,Current Urban (7b),OLR,W m⁻²,6,279.843597,5.816808
+7b,Current Urban (7b),OLR,W m⁻²,7,284.464783,5.331073
+7b,Current Urban (7b),OLR,W m⁻²,8,290.341644,4.715204
+7b,Current Urban (7b),OLR,W m⁻²,9,296.413177,4.612215
+7b,Current Urban (7b),OLR,W m⁻²,10,301.802856,5.523475
+7b,Current Urban (7b),OLR,W m⁻²,11,305.70282,7.367635
+7b,Current Urban (7b),OLR,W m⁻²,12,308.003479,9.310644
+7b,Current Urban (7b),OLR,W m⁻²,13,309.871552,9.530714
+7b,Current Urban (7b),OLR,W m⁻²,14,304.326111,16.216249
+7b,Current Urban (7b),OLR,W m⁻²,15,292.828674,15.960521
+7b,Current Urban (7b),OLR,W m⁻²,16,289.568817,8.975484
+7b,Current Urban (7b),OLR,W m⁻²,17,292.114838,9.463003
+7b,Current Urban (7b),OLR,W m⁻²,18,288.476318,15.201734
+7b,Current Urban (7b),OLR,W m⁻²,19,287.81076,13.102736
+7b,Current Urban (7b),OLR,W m⁻²,20,286.510315,8.524573
+7b,Current Urban (7b),OLR,W m⁻²,21,286.07251,8.173893
+7b,Current Urban (7b),OLR,W m⁻²,22,284.109222,6.975051
+7b,Current Urban (7b),OLR,W m⁻²,23,283.991486,5.55816
+7b,Current Urban (7b),U10,m s⁻¹,0,0.164508,0.820642
+7b,Current Urban (7b),U10,m s⁻¹,1,0.157145,0.820512
+7b,Current Urban (7b),U10,m s⁻¹,2,0.113411,0.784698
+7b,Current Urban (7b),U10,m s⁻¹,3,0.167249,0.757696
+7b,Current Urban (7b),U10,m s⁻¹,4,0.144371,0.76259
+7b,Current Urban (7b),U10,m s⁻¹,5,0.140344,0.76374
+7b,Current Urban (7b),U10,m s⁻¹,6,0.128292,0.756976
+7b,Current Urban (7b),U10,m s⁻¹,7,0.207257,0.768172
+7b,Current Urban (7b),U10,m s⁻¹,8,0.316452,0.799722
+7b,Current Urban (7b),U10,m s⁻¹,9,0.449924,0.886825
+7b,Current Urban (7b),U10,m s⁻¹,10,0.748987,1.038344
+7b,Current Urban (7b),U10,m s⁻¹,11,1.186297,1.214256
+7b,Current Urban (7b),U10,m s⁻¹,12,1.573539,1.403773
+7b,Current Urban (7b),U10,m s⁻¹,13,1.984719,1.521523
+7b,Current Urban (7b),U10,m s⁻¹,14,2.364908,1.61543
+7b,Current Urban (7b),U10,m s⁻¹,15,2.714811,1.689225
+7b,Current Urban (7b),U10,m s⁻¹,16,2.873549,1.662986
+7b,Current Urban (7b),U10,m s⁻¹,17,2.847523,1.572121
+7b,Current Urban (7b),U10,m s⁻¹,18,2.555343,1.53346
+7b,Current Urban (7b),U10,m s⁻¹,19,2.033609,1.435248
+7b,Current Urban (7b),U10,m s⁻¹,20,1.396672,1.258651
+7b,Current Urban (7b),U10,m s⁻¹,21,0.767528,1.124767
+7b,Current Urban (7b),U10,m s⁻¹,22,0.429227,0.952399
+7b,Current Urban (7b),U10,m s⁻¹,23,0.240584,0.832831
+7b,Current Urban (7b),V10,m s⁻¹,0,0.159721,0.819835
+7b,Current Urban (7b),V10,m s⁻¹,1,0.157922,0.825724
+7b,Current Urban (7b),V10,m s⁻¹,2,0.154145,0.775463
+7b,Current Urban (7b),V10,m s⁻¹,3,0.072625,0.761981
+7b,Current Urban (7b),V10,m s⁻¹,4,0.089635,0.802779
+7b,Current Urban (7b),V10,m s⁻¹,5,0.184835,0.823685
+7b,Current Urban (7b),V10,m s⁻¹,6,0.239851,0.844821
+7b,Current Urban (7b),V10,m s⁻¹,7,0.305481,0.817413
+7b,Current Urban (7b),V10,m s⁻¹,8,0.436657,0.885553
+7b,Current Urban (7b),V10,m s⁻¹,9,0.693779,0.984335
+7b,Current Urban (7b),V10,m s⁻¹,10,1.008136,1.038875
+7b,Current Urban (7b),V10,m s⁻¹,11,1.38259,1.124139
+7b,Current Urban (7b),V10,m s⁻¹,12,1.715065,1.26794
+7b,Current Urban (7b),V10,m s⁻¹,13,1.910887,1.416218
+7b,Current Urban (7b),V10,m s⁻¹,14,2.091912,1.574959
+7b,Current Urban (7b),V10,m s⁻¹,15,1.99138,1.685469
+7b,Current Urban (7b),V10,m s⁻¹,16,1.68781,1.803084
+7b,Current Urban (7b),V10,m s⁻¹,17,1.530558,1.701449
+7b,Current Urban (7b),V10,m s⁻¹,18,1.30166,1.576254
+7b,Current Urban (7b),V10,m s⁻¹,19,1.03816,1.432624
+7b,Current Urban (7b),V10,m s⁻¹,20,0.85459,1.225055
+7b,Current Urban (7b),V10,m s⁻¹,21,0.642556,0.998789
+7b,Current Urban (7b),V10,m s⁻¹,22,0.424979,0.880062
+7b,Current Urban (7b),V10,m s⁻¹,23,0.256153,0.786653
+7b,Current Urban (7b),PBLH,m,0,131.742477,46.685448
+7b,Current Urban (7b),PBLH,m,1,125.823837,46.232578
+7b,Current Urban (7b),PBLH,m,2,122.229523,46.334724
+7b,Current Urban (7b),PBLH,m,3,122.129166,46.914448
+7b,Current Urban (7b),PBLH,m,4,129.561722,50.156231
+7b,Current Urban (7b),PBLH,m,5,145.197113,55.186577
+7b,Current Urban (7b),PBLH,m,6,162.845642,61.616402
+7b,Current Urban (7b),PBLH,m,7,216.419861,62.298729
+7b,Current Urban (7b),PBLH,m,8,302.865265,61.071552
+7b,Current Urban (7b),PBLH,m,9,412.297821,77.831787
+7b,Current Urban (7b),PBLH,m,10,542.320312,134.774323
+7b,Current Urban (7b),PBLH,m,11,704.276001,268.987457
+7b,Current Urban (7b),PBLH,m,12,902.486328,425.274231
+7b,Current Urban (7b),PBLH,m,13,1095.241577,537.536804
+7b,Current Urban (7b),PBLH,m,14,1125.660645,596.084595
+7b,Current Urban (7b),PBLH,m,15,955.711365,562.748047
+7b,Current Urban (7b),PBLH,m,16,810.001465,488.305084
+7b,Current Urban (7b),PBLH,m,17,674.566345,406.170105
+7b,Current Urban (7b),PBLH,m,18,494.556244,275.033295
+7b,Current Urban (7b),PBLH,m,19,339.915985,166.150543
+7b,Current Urban (7b),PBLH,m,20,226.14505,98.277893
+7b,Current Urban (7b),PBLH,m,21,179.481079,71.465439
+7b,Current Urban (7b),PBLH,m,22,155.333084,59.110077
+7b,Current Urban (7b),PBLH,m,23,137.265549,49.959557
+7b,Current Urban (7b),VEGFRA,%,0,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,1,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,2,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,3,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,4,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,5,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,6,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,7,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,8,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,9,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,10,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,11,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,12,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,13,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,14,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,15,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,16,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,17,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,18,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,19,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,20,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,21,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,22,38.200645,18.944048
+7b,Current Urban (7b),VEGFRA,%,23,38.200645,18.944048
+7b,Current Urban (7b),ALBEDO,–,0,0.195601,0.043426
+7b,Current Urban (7b),ALBEDO,–,1,0.195601,0.043426
+7b,Current Urban (7b),ALBEDO,–,2,0.195601,0.043426
+7b,Current Urban (7b),ALBEDO,–,3,0.195601,0.043426
+7b,Current Urban (7b),ALBEDO,–,4,0.195601,0.043426
+7b,Current Urban (7b),ALBEDO,–,5,0.195601,0.043426
+7b,Current Urban (7b),ALBEDO,–,6,0.173334,0.028883
+7b,Current Urban (7b),ALBEDO,–,7,0.16684,0.030803
+7b,Current Urban (7b),ALBEDO,–,8,0.160088,0.032771
+7b,Current Urban (7b),ALBEDO,–,9,0.15574,0.033962
+7b,Current Urban (7b),ALBEDO,–,10,0.153561,0.034582
+7b,Current Urban (7b),ALBEDO,–,11,0.152339,0.034913
+7b,Current Urban (7b),ALBEDO,–,12,0.150976,0.035214
+7b,Current Urban (7b),ALBEDO,–,13,0.149629,0.035499
+7b,Current Urban (7b),ALBEDO,–,14,0.151107,0.035187
+7b,Current Urban (7b),ALBEDO,–,15,0.152465,0.034884
+7b,Current Urban (7b),ALBEDO,–,16,0.15369,0.034547
+7b,Current Urban (7b),ALBEDO,–,17,0.155991,0.033894
+7b,Current Urban (7b),ALBEDO,–,18,0.1606,0.032637
+7b,Current Urban (7b),ALBEDO,–,19,0.167536,0.030566
+7b,Current Urban (7b),ALBEDO,–,20,0.178352,0.035958
+7b,Current Urban (7b),ALBEDO,–,21,0.195601,0.043426
+7b,Current Urban (7b),ALBEDO,–,22,0.195601,0.043426
+7b,Current Urban (7b),ALBEDO,–,23,0.195601,0.043426
+7b,Current Urban (7b),EMISS,–,0,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,1,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,2,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,3,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,4,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,5,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,6,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,7,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,8,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,9,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,10,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,11,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,12,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,13,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,14,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,15,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,16,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,17,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,18,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,19,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,20,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,21,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,22,0.917833,0.00737
+7b,Current Urban (7b),EMISS,–,23,0.917833,0.00737
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,0,0.157215,0.081266
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,1,0.157057,0.081018
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,2,0.156904,0.080783
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,3,0.156765,0.08056
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,4,0.156632,0.080349
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,5,0.15651,0.080147
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,6,0.15639,0.079952
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,7,0.156228,0.079736
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,8,0.155897,0.07938
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,9,0.155378,0.07884
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,10,0.154666,0.078092
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,11,0.153755,0.077107
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,12,0.152653,0.075867
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,13,0.151412,0.07444
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,14,0.15014,0.072972
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,15,0.148949,0.071612
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,16,0.1479,0.070434
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,17,0.147001,0.069441
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,18,0.146274,0.068635
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,19,0.145739,0.068022
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,20,0.145409,0.067597
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,21,0.156617,0.082362
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,22,0.156451,0.08208
+7b,Current Urban (7b),SMOIS_L0,m³ m⁻³,23,0.156267,0.08177
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,0,0.192228,0.070627
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,1,0.19225,0.070665
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,2,0.19227,0.070698
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,3,0.19229,0.070727
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,4,0.192308,0.070753
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,5,0.192323,0.070776
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,6,0.192336,0.070796
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,7,0.192324,0.070816
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,8,0.192229,0.070842
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,9,0.192048,0.070881
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,10,0.191801,0.070947
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,11,0.191519,0.071058
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,12,0.191232,0.071226
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,13,0.190954,0.071439
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,14,0.190693,0.071664
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,15,0.190442,0.071865
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,16,0.190205,0.072031
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,17,0.189992,0.072165
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,18,0.189826,0.072273
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,19,0.189729,0.07236
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,20,0.189719,0.072431
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,21,0.190402,0.072326
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,22,0.19043,0.072379
+7b,Current Urban (7b),SMOIS_L1,m³ m⁻³,23,0.190456,0.072423
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,0,0.176441,0.031151
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,1,0.176447,0.031152
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,2,0.176451,0.031154
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,3,0.176456,0.031155
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,4,0.176462,0.031156
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,5,0.176468,0.031158
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,6,0.176473,0.031159
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,7,0.176463,0.031162
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,8,0.176403,0.031175
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,9,0.176288,0.0312
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,10,0.176129,0.031237
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,11,0.175937,0.031282
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,12,0.175726,0.031333
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,13,0.17551,0.031389
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,14,0.175298,0.031446
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,15,0.175098,0.031501
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,16,0.174919,0.031549
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,17,0.174764,0.03159
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,18,0.174644,0.031621
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,19,0.174568,0.031641
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,20,0.174551,0.031649
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,21,0.17456,0.031653
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,22,0.174569,0.031656
+7b,Current Urban (7b),SMOIS_L2,m³ m⁻³,23,0.174577,0.03166
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,0,0.186195,0.028078
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,1,0.186196,0.028078
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,2,0.186198,0.028079
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,3,0.186199,0.02808
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,4,0.186201,0.02808
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,5,0.186202,0.028081
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,6,0.186204,0.028081
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,7,0.186205,0.028082
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,8,0.186207,0.028083
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,9,0.186208,0.028083
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,10,0.18621,0.028084
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,11,0.186211,0.028085
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,12,0.186213,0.028085
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,13,0.186214,0.028086
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,14,0.186215,0.028087
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,15,0.186217,0.028087
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,16,0.186218,0.028088
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,17,0.18622,0.028088
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,18,0.186221,0.028089
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,19,0.186222,0.02809
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,20,0.186224,0.02809
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,21,0.186225,0.028091
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,22,0.186226,0.028092
+7b,Current Urban (7b),SMOIS_L3,m³ m⁻³,23,0.186228,0.028092
+7b,Current Urban (7b),WSPD,m s⁻¹,0,1.166639,0.654518
+7b,Current Urban (7b),WSPD,m s⁻¹,1,1.125517,0.668832
+7b,Current Urban (7b),WSPD,m s⁻¹,2,1.04608,0.647268
+7b,Current Urban (7b),WSPD,m s⁻¹,3,0.998415,0.621877
+7b,Current Urban (7b),WSPD,m s⁻¹,4,1.027724,0.650564
+7b,Current Urban (7b),WSPD,m s⁻¹,5,1.049925,0.657267
+7b,Current Urban (7b),WSPD,m s⁻¹,6,1.087331,0.633094
+7b,Current Urban (7b),WSPD,m s⁻¹,7,1.133829,0.596162
+7b,Current Urban (7b),WSPD,m s⁻¹,8,1.270959,0.597152
+7b,Current Urban (7b),WSPD,m s⁻¹,9,1.558531,0.650232
+7b,Current Urban (7b),WSPD,m s⁻¹,10,1.936492,0.698976
+7b,Current Urban (7b),WSPD,m s⁻¹,11,2.454643,0.778569
+7b,Current Urban (7b),WSPD,m s⁻¹,12,2.999396,0.900753
+7b,Current Urban (7b),WSPD,m s⁻¹,13,3.48286,0.927025
+7b,Current Urban (7b),WSPD,m s⁻¹,14,3.983711,0.94669
+7b,Current Urban (7b),WSPD,m s⁻¹,15,4.287449,0.951071
+7b,Current Urban (7b),WSPD,m s⁻¹,16,4.244814,0.982559
+7b,Current Urban (7b),WSPD,m s⁻¹,17,4.016106,0.955825
+7b,Current Urban (7b),WSPD,m s⁻¹,18,3.662295,0.97467
+7b,Current Urban (7b),WSPD,m s⁻¹,19,3.084183,0.923478
+7b,Current Urban (7b),WSPD,m s⁻¹,20,2.361697,0.850074
+7b,Current Urban (7b),WSPD,m s⁻¹,21,1.804534,0.754167
+7b,Current Urban (7b),WSPD,m s⁻¹,22,1.465378,0.660654
+7b,Current Urban (7b),WSPD,m s⁻¹,23,1.228887,0.611332
+7b,Current Urban (7b),CLDFRA,–,0,4.7e-05,0.001025
+7b,Current Urban (7b),CLDFRA,–,1,3.4e-05,0.00126
+7b,Current Urban (7b),CLDFRA,–,2,3e-05,0.00143
+7b,Current Urban (7b),CLDFRA,–,3,5.5e-05,0.001914
+7b,Current Urban (7b),CLDFRA,–,4,0.000217,0.004456
+7b,Current Urban (7b),CLDFRA,–,5,0.000263,0.004132
+7b,Current Urban (7b),CLDFRA,–,6,0.000566,0.005763
+7b,Current Urban (7b),CLDFRA,–,7,0.00112,0.007221
+7b,Current Urban (7b),CLDFRA,–,8,0.000553,0.004585
+7b,Current Urban (7b),CLDFRA,–,9,0.000188,0.002356
+7b,Current Urban (7b),CLDFRA,–,10,1e-05,0.000446
+7b,Current Urban (7b),CLDFRA,–,11,0.0,0.0
+7b,Current Urban (7b),CLDFRA,–,12,0.0,0.0
+7b,Current Urban (7b),CLDFRA,–,13,0.0,0.0
+7b,Current Urban (7b),CLDFRA,–,14,0.0,0.0
+7b,Current Urban (7b),CLDFRA,–,15,1e-06,0.000169
+7b,Current Urban (7b),CLDFRA,–,16,1e-06,0.000169
+7b,Current Urban (7b),CLDFRA,–,17,1.6e-05,0.000943
+7b,Current Urban (7b),CLDFRA,–,18,1.3e-05,0.000783
+7b,Current Urban (7b),CLDFRA,–,19,2.3e-05,0.000968
+7b,Current Urban (7b),CLDFRA,–,20,2.4e-05,0.000695
+7b,Current Urban (7b),CLDFRA,–,21,3e-06,0.000238
+7b,Current Urban (7b),CLDFRA,–,22,1e-06,0.000169
+7b,Current Urban (7b),CLDFRA,–,23,4e-06,0.000407
+7b,Current Urban (7b),SWUPT,W m⁻²,0,0.0,0.0
+7b,Current Urban (7b),SWUPT,W m⁻²,1,0.0,0.0
+7b,Current Urban (7b),SWUPT,W m⁻²,2,0.0,0.0
+7b,Current Urban (7b),SWUPT,W m⁻²,3,0.0,0.0
+7b,Current Urban (7b),SWUPT,W m⁻²,4,0.0,0.0
+7b,Current Urban (7b),SWUPT,W m⁻²,5,0.0,0.0
+7b,Current Urban (7b),SWUPT,W m⁻²,6,11.197559,1.57592
+7b,Current Urban (7b),SWUPT,W m⁻²,7,66.178719,12.272974
+7b,Current Urban (7b),SWUPT,W m⁻²,8,103.482132,21.87969
+7b,Current Urban (7b),SWUPT,W m⁻²,9,132.868286,28.831379
+7b,Current Urban (7b),SWUPT,W m⁻²,10,157.347931,33.968994
+7b,Current Urban (7b),SWUPT,W m⁻²,11,178.371307,43.835079
+7b,Current Urban (7b),SWUPT,W m⁻²,12,187.093521,44.892265
+7b,Current Urban (7b),SWUPT,W m⁻²,13,185.976364,39.319538
+7b,Current Urban (7b),SWUPT,W m⁻²,14,201.968353,69.520706
+7b,Current Urban (7b),SWUPT,W m⁻²,15,219.507263,71.888565
+7b,Current Urban (7b),SWUPT,W m⁻²,16,190.430923,44.921104
+7b,Current Urban (7b),SWUPT,W m⁻²,17,144.210022,27.105152
+7b,Current Urban (7b),SWUPT,W m⁻²,18,110.895233,27.616293
+7b,Current Urban (7b),SWUPT,W m⁻²,19,66.064438,13.060629
+7b,Current Urban (7b),SWUPT,W m⁻²,20,4.143764,1.097813
+7b,Current Urban (7b),SWUPT,W m⁻²,21,0.0,0.0
+7b,Current Urban (7b),SWUPT,W m⁻²,22,0.0,0.0
+7b,Current Urban (7b),SWUPT,W m⁻²,23,0.0,0.0
+84,No Urban (84),T2,°C,0,294.058716,1.481137
+84,No Urban (84),T2,°C,1,293.598724,1.553554
+84,No Urban (84),T2,°C,2,293.064178,1.641596
+84,No Urban (84),T2,°C,3,292.662628,1.61983
+84,No Urban (84),T2,°C,4,292.384583,1.662084
+84,No Urban (84),T2,°C,5,292.149506,1.698384
+84,No Urban (84),T2,°C,6,292.048431,1.675208
+84,No Urban (84),T2,°C,7,293.909943,1.581428
+84,No Urban (84),T2,°C,8,296.929199,1.196392
+84,No Urban (84),T2,°C,9,299.923981,1.27692
+84,No Urban (84),T2,°C,10,302.421051,1.498888
+84,No Urban (84),T2,°C,11,304.431763,1.887548
+84,No Urban (84),T2,°C,12,305.693512,2.289361
+84,No Urban (84),T2,°C,13,306.466461,2.625121
+84,No Urban (84),T2,°C,14,306.630341,2.921149
+84,No Urban (84),T2,°C,15,305.999847,3.12911
+84,No Urban (84),T2,°C,16,305.05072,3.172863
+84,No Urban (84),T2,°C,17,303.970795,3.021673
+84,No Urban (84),T2,°C,18,302.427856,2.68704
+84,No Urban (84),T2,°C,19,300.322266,2.281213
+84,No Urban (84),T2,°C,20,297.122772,1.972376
+84,No Urban (84),T2,°C,21,295.759552,1.720782
+84,No Urban (84),T2,°C,22,295.201508,1.5359
+84,No Urban (84),T2,°C,23,294.911926,1.486743
+84,No Urban (84),TSK,°C,0,290.843719,1.714956
+84,No Urban (84),TSK,°C,1,290.307343,1.724688
+84,No Urban (84),TSK,°C,2,289.74115,1.70889
+84,No Urban (84),TSK,°C,3,289.164856,1.68844
+84,No Urban (84),TSK,°C,4,288.881378,1.748752
+84,No Urban (84),TSK,°C,5,288.651337,1.831903
+84,No Urban (84),TSK,°C,6,288.981598,1.698115
+84,No Urban (84),TSK,°C,7,295.395966,1.184481
+84,No Urban (84),TSK,°C,8,301.26532,1.193189
+84,No Urban (84),TSK,°C,9,306.636658,1.429728
+84,No Urban (84),TSK,°C,10,311.209381,1.740312
+84,No Urban (84),TSK,°C,11,314.201538,2.170979
+84,No Urban (84),TSK,°C,12,316.200165,2.553966
+84,No Urban (84),TSK,°C,13,316.87912,2.75535
+84,No Urban (84),TSK,°C,14,316.368866,2.97411
+84,No Urban (84),TSK,°C,15,314.383423,3.140967
+84,No Urban (84),TSK,°C,16,311.954041,3.001415
+84,No Urban (84),TSK,°C,17,309.203339,2.768685
+84,No Urban (84),TSK,°C,18,305.55777,2.41937
+84,No Urban (84),TSK,°C,19,301.199982,2.082672
+84,No Urban (84),TSK,°C,20,295.512909,2.20536
+84,No Urban (84),TSK,°C,21,293.845978,2.031968
+84,No Urban (84),TSK,°C,22,292.856628,1.838603
+84,No Urban (84),TSK,°C,23,292.121948,1.751253
+84,No Urban (84),HFX,W m⁻²,0,-10.591057,8.219687
+84,No Urban (84),HFX,W m⁻²,1,-11.220107,8.988957
+84,No Urban (84),HFX,W m⁻²,2,-10.960538,8.478144
+84,No Urban (84),HFX,W m⁻²,3,-10.180785,8.399314
+84,No Urban (84),HFX,W m⁻²,4,-10.638629,9.014685
+84,No Urban (84),HFX,W m⁻²,5,-11.045682,9.593862
+84,No Urban (84),HFX,W m⁻²,6,-9.521149,9.466343
+84,No Urban (84),HFX,W m⁻²,7,25.988655,10.991132
+84,No Urban (84),HFX,W m⁻²,8,103.187561,18.347124
+84,No Urban (84),HFX,W m⁻²,9,190.978546,27.599218
+84,No Urban (84),HFX,W m⁻²,10,272.401184,36.782768
+84,No Urban (84),HFX,W m⁻²,11,341.243011,48.005878
+84,No Urban (84),HFX,W m⁻²,12,393.875824,54.389008
+84,No Urban (84),HFX,W m⁻²,13,422.068146,49.883553
+84,No Urban (84),HFX,W m⁻²,14,414.05191,52.531944
+84,No Urban (84),HFX,W m⁻²,15,367.49585,59.314838
+84,No Urban (84),HFX,W m⁻²,16,298.874176,48.119003
+84,No Urban (84),HFX,W m⁻²,17,214.897598,36.606293
+84,No Urban (84),HFX,W m⁻²,18,117.657478,27.485538
+84,No Urban (84),HFX,W m⁻²,19,29.198326,15.491557
+84,No Urban (84),HFX,W m⁻²,20,-14.801213,12.007812
+84,No Urban (84),HFX,W m⁻²,21,-11.563979,10.160138
+84,No Urban (84),HFX,W m⁻²,22,-10.203422,7.931225
+84,No Urban (84),HFX,W m⁻²,23,-10.276672,7.586088
+84,No Urban (84),LH,W m⁻²,0,-0.964052,2.67567
+84,No Urban (84),LH,W m⁻²,1,-1.280132,2.86889
+84,No Urban (84),LH,W m⁻²,2,-1.508293,2.996534
+84,No Urban (84),LH,W m⁻²,3,-1.753207,3.054832
+84,No Urban (84),LH,W m⁻²,4,-2.141175,3.234638
+84,No Urban (84),LH,W m⁻²,5,-2.356325,3.344355
+84,No Urban (84),LH,W m⁻²,6,-0.937363,3.142784
+84,No Urban (84),LH,W m⁻²,7,17.078972,8.501073
+84,No Urban (84),LH,W m⁻²,8,38.393143,17.066662
+84,No Urban (84),LH,W m⁻²,9,57.133339,25.011625
+84,No Urban (84),LH,W m⁻²,10,73.250153,33.001572
+84,No Urban (84),LH,W m⁻²,11,83.872849,38.470009
+84,No Urban (84),LH,W m⁻²,12,90.268654,41.683609
+84,No Urban (84),LH,W m⁻²,13,92.08857,43.145641
+84,No Urban (84),LH,W m⁻²,14,89.335709,41.281704
+84,No Urban (84),LH,W m⁻²,15,83.422241,38.73148
+84,No Urban (84),LH,W m⁻²,16,74.689018,34.418884
+84,No Urban (84),LH,W m⁻²,17,62.806007,28.64859
+84,No Urban (84),LH,W m⁻²,18,46.524075,21.272617
+84,No Urban (84),LH,W m⁻²,19,25.050648,11.633821
+84,No Urban (84),LH,W m⁻²,20,1.63804,2.952624
+84,No Urban (84),LH,W m⁻²,21,0.361856,2.914966
+84,No Urban (84),LH,W m⁻²,22,-0.073827,2.65759
+84,No Urban (84),LH,W m⁻²,23,-0.362237,2.526703
+84,No Urban (84),GRDFLX,W m⁻²,0,43.238792,10.550739
+84,No Urban (84),GRDFLX,W m⁻²,1,40.507038,10.241991
+84,No Urban (84),GRDFLX,W m⁻²,2,38.426331,9.621392
+84,No Urban (84),GRDFLX,W m⁻²,3,36.709988,9.216619
+84,No Urban (84),GRDFLX,W m⁻²,4,34.069515,9.441023
+84,No Urban (84),GRDFLX,W m⁻²,5,31.553593,9.683052
+84,No Urban (84),GRDFLX,W m⁻²,6,26.184673,8.188082
+84,No Urban (84),GRDFLX,W m⁻²,7,-11.706124,8.910572
+84,No Urban (84),GRDFLX,W m⁻²,8,-41.878582,18.725187
+84,No Urban (84),GRDFLX,W m⁻²,9,-65.270821,25.58703
+84,No Urban (84),GRDFLX,W m⁻²,10,-80.87809,29.111862
+84,No Urban (84),GRDFLX,W m⁻²,11,-86.58271,30.195648
+84,No Urban (84),GRDFLX,W m⁻²,12,-86.194809,29.211185
+84,No Urban (84),GRDFLX,W m⁻²,13,-79.189499,25.651255
+84,No Urban (84),GRDFLX,W m⁻²,14,-67.173492,22.04513
+84,No Urban (84),GRDFLX,W m⁻²,15,-48.911407,17.604984
+84,No Urban (84),GRDFLX,W m⁻²,16,-31.637346,13.779703
+84,No Urban (84),GRDFLX,W m⁻²,17,-14.63854,11.01858
+84,No Urban (84),GRDFLX,W m⁻²,18,5.232646,10.287951
+84,No Urban (84),GRDFLX,W m⁻²,19,26.238939,11.980484
+84,No Urban (84),GRDFLX,W m⁻²,20,51.210609,15.133299
+84,No Urban (84),GRDFLX,W m⁻²,21,51.270473,13.940094
+84,No Urban (84),GRDFLX,W m⁻²,22,48.62426,12.214049
+84,No Urban (84),GRDFLX,W m⁻²,23,45.366039,10.968527
+84,No Urban (84),SWDNB,W m⁻²,0,0.0,0.0
+84,No Urban (84),SWDNB,W m⁻²,1,0.0,0.0
+84,No Urban (84),SWDNB,W m⁻²,2,0.0,0.0
+84,No Urban (84),SWDNB,W m⁻²,3,0.0,0.0
+84,No Urban (84),SWDNB,W m⁻²,4,0.0,0.0
+84,No Urban (84),SWDNB,W m⁻²,5,0.0,0.0
+84,No Urban (84),SWDNB,W m⁻²,6,12.883639,2.245774
+84,No Urban (84),SWDNB,W m⁻²,7,180.256592,18.677788
+84,No Urban (84),SWDNB,W m⁻²,8,390.585571,22.829073
+84,No Urban (84),SWDNB,W m⁻²,9,597.24585,24.998726
+84,No Urban (84),SWDNB,W m⁻²,10,774.807861,27.686268
+84,No Urban (84),SWDNB,W m⁻²,11,905.250977,32.576118
+84,No Urban (84),SWDNB,W m⁻²,12,994.687561,31.527658
+84,No Urban (84),SWDNB,W m⁻²,13,1028.654419,18.06418
+84,No Urban (84),SWDNB,W m⁻²,14,992.269958,29.921642
+84,No Urban (84),SWDNB,W m⁻²,15,881.737915,52.302528
+84,No Urban (84),SWDNB,W m⁻²,16,737.694153,33.672108
+84,No Urban (84),SWDNB,W m⁻²,17,569.003296,19.863026
+84,No Urban (84),SWDNB,W m⁻²,18,365.995209,22.716719
+84,No Urban (84),SWDNB,W m⁻²,19,162.130646,13.061981
+84,No Urban (84),SWDNB,W m⁻²,20,3.300673,1.11004
+84,No Urban (84),SWDNB,W m⁻²,21,0.0,0.0
+84,No Urban (84),SWDNB,W m⁻²,22,0.0,0.0
+84,No Urban (84),SWDNB,W m⁻²,23,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,0,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,1,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,2,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,3,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,4,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,5,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,6,3.303076,0.638374
+84,No Urban (84),SWUPB,W m⁻²,7,46.172005,6.756728
+84,No Urban (84),SWUPB,W m⁻²,8,99.990112,12.568899
+84,No Urban (84),SWUPB,W m⁻²,9,152.865616,18.266516
+84,No Urban (84),SWUPB,W m⁻²,10,198.251602,23.550648
+84,No Urban (84),SWUPB,W m⁻²,11,231.613434,28.449717
+84,No Urban (84),SWUPB,W m⁻²,12,254.541382,30.062038
+84,No Urban (84),SWUPB,W m⁻²,13,263.14975,27.953421
+84,No Urban (84),SWUPB,W m⁻²,14,253.885605,28.416172
+84,No Urban (84),SWUPB,W m⁻²,15,225.605621,30.365686
+84,No Urban (84),SWUPB,W m⁻²,16,188.84462,23.179935
+84,No Urban (84),SWUPB,W m⁻²,17,145.679794,16.320219
+84,No Urban (84),SWUPB,W m⁻²,18,93.741547,11.607084
+84,No Urban (84),SWUPB,W m⁻²,19,41.553692,5.447565
+84,No Urban (84),SWUPB,W m⁻²,20,0.843608,0.282117
+84,No Urban (84),SWUPB,W m⁻²,21,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,22,0.0,0.0
+84,No Urban (84),SWUPB,W m⁻²,23,0.0,0.0
+84,No Urban (84),LWDNB,W m⁻²,0,347.645447,5.472838
+84,No Urban (84),LWDNB,W m⁻²,1,346.473419,5.84584
+84,No Urban (84),LWDNB,W m⁻²,2,345.475433,7.425254
+84,No Urban (84),LWDNB,W m⁻²,3,344.69989,8.413982
+84,No Urban (84),LWDNB,W m⁻²,4,344.892303,10.433519
+84,No Urban (84),LWDNB,W m⁻²,5,345.665619,11.530278
+84,No Urban (84),LWDNB,W m⁻²,6,346.074951,12.469215
+84,No Urban (84),LWDNB,W m⁻²,7,347.617249,12.530505
+84,No Urban (84),LWDNB,W m⁻²,8,352.733887,7.698264
+84,No Urban (84),LWDNB,W m⁻²,9,360.574371,6.069616
+84,No Urban (84),LWDNB,W m⁻²,10,369.628906,6.227306
+84,No Urban (84),LWDNB,W m⁻²,11,377.363373,7.70051
+84,No Urban (84),LWDNB,W m⁻²,12,382.327179,9.425591
+84,No Urban (84),LWDNB,W m⁻²,13,385.026978,10.460607
+84,No Urban (84),LWDNB,W m⁻²,14,386.333527,11.978073
+84,No Urban (84),LWDNB,W m⁻²,15,385.138153,13.726179
+84,No Urban (84),LWDNB,W m⁻²,16,382.618347,13.866598
+84,No Urban (84),LWDNB,W m⁻²,17,378.400208,12.546605
+84,No Urban (84),LWDNB,W m⁻²,18,373.962952,11.731351
+84,No Urban (84),LWDNB,W m⁻²,19,368.814606,10.299571
+84,No Urban (84),LWDNB,W m⁻²,20,361.49823,8.408508
+84,No Urban (84),LWDNB,W m⁻²,21,356.611328,6.767713
+84,No Urban (84),LWDNB,W m⁻²,22,354.506958,5.706904
+84,No Urban (84),LWDNB,W m⁻²,23,353.337677,5.354139
+84,No Urban (84),LWUPB,W m⁻²,0,403.225403,9.276832
+84,No Urban (84),LWUPB,W m⁻²,1,400.228363,9.334908
+84,No Urban (84),LWUPB,W m⁻²,2,397.218628,9.310653
+84,No Urban (84),LWUPB,W m⁻²,3,394.135437,9.219477
+84,No Urban (84),LWUPB,W m⁻²,4,392.463074,9.579092
+84,No Urban (84),LWUPB,W m⁻²,5,391.380341,10.101824
+84,No Urban (84),LWUPB,W m⁻²,6,390.728638,9.921579
+84,No Urban (84),LWUPB,W m⁻²,7,424.246185,6.805774
+84,No Urban (84),LWUPB,W m⁻²,8,458.090668,6.961063
+84,No Urban (84),LWUPB,W m⁻²,9,491.015045,8.774028
+84,No Urban (84),LWUPB,W m⁻²,10,520.740234,11.091375
+84,No Urban (84),LWUPB,W m⁻²,11,541.934082,14.339815
+84,No Urban (84),LWUPB,W m⁻²,12,555.775574,17.315796
+84,No Urban (84),LWUPB,W m⁻²,13,561.435791,19.027735
+84,No Urban (84),LWUPB,W m⁻²,14,558.937622,20.438463
+84,No Urban (84),LWUPB,W m⁻²,15,545.986694,21.5042
+84,No Urban (84),LWUPB,W m⁻²,16,529.902893,20.205029
+84,No Urban (84),LWUPB,W m⁻²,17,512.563354,18.426846
+84,No Urban (84),LWUPB,W m⁻²,18,490.014893,15.517656
+84,No Urban (84),LWUPB,W m⁻²,19,464.015594,12.867744
+84,No Urban (84),LWUPB,W m⁻²,20,431.044373,12.181711
+84,No Urban (84),LWUPB,W m⁻²,21,420.00235,11.354994
+84,No Urban (84),LWUPB,W m⁻²,22,414.199036,10.078584
+84,No Urban (84),LWUPB,W m⁻²,23,410.114258,9.530145
+84,No Urban (84),GLW,W m⁻²,0,347.645447,5.472838
+84,No Urban (84),GLW,W m⁻²,1,346.473419,5.84584
+84,No Urban (84),GLW,W m⁻²,2,345.475433,7.425254
+84,No Urban (84),GLW,W m⁻²,3,344.69989,8.413982
+84,No Urban (84),GLW,W m⁻²,4,344.892303,10.433519
+84,No Urban (84),GLW,W m⁻²,5,345.665619,11.530278
+84,No Urban (84),GLW,W m⁻²,6,346.074951,12.469215
+84,No Urban (84),GLW,W m⁻²,7,347.617249,12.530505
+84,No Urban (84),GLW,W m⁻²,8,352.733887,7.698264
+84,No Urban (84),GLW,W m⁻²,9,360.574371,6.069616
+84,No Urban (84),GLW,W m⁻²,10,369.628906,6.227306
+84,No Urban (84),GLW,W m⁻²,11,377.363373,7.70051
+84,No Urban (84),GLW,W m⁻²,12,382.327179,9.425591
+84,No Urban (84),GLW,W m⁻²,13,385.026978,10.460607
+84,No Urban (84),GLW,W m⁻²,14,386.333527,11.978073
+84,No Urban (84),GLW,W m⁻²,15,385.138153,13.726179
+84,No Urban (84),GLW,W m⁻²,16,382.618347,13.866598
+84,No Urban (84),GLW,W m⁻²,17,378.400208,12.546605
+84,No Urban (84),GLW,W m⁻²,18,373.962952,11.731351
+84,No Urban (84),GLW,W m⁻²,19,368.814606,10.299571
+84,No Urban (84),GLW,W m⁻²,20,361.49823,8.408508
+84,No Urban (84),GLW,W m⁻²,21,356.611328,6.767713
+84,No Urban (84),GLW,W m⁻²,22,354.506958,5.706904
+84,No Urban (84),GLW,W m⁻²,23,353.337677,5.354139
+84,No Urban (84),OLR,W m⁻²,0,284.554657,3.143702
+84,No Urban (84),OLR,W m⁻²,1,282.455627,3.727624
+84,No Urban (84),OLR,W m⁻²,2,280.72467,3.431844
+84,No Urban (84),OLR,W m⁻²,3,281.374451,2.719925
+84,No Urban (84),OLR,W m⁻²,4,280.235077,4.03613
+84,No Urban (84),OLR,W m⁻²,5,278.608215,5.05686
+84,No Urban (84),OLR,W m⁻²,6,277.165985,5.544905
+84,No Urban (84),OLR,W m⁻²,7,284.329559,5.123223
+84,No Urban (84),OLR,W m⁻²,8,290.656219,5.392091
+84,No Urban (84),OLR,W m⁻²,9,297.953369,5.647793
+84,No Urban (84),OLR,W m⁻²,10,303.714478,6.828872
+84,No Urban (84),OLR,W m⁻²,11,307.666168,7.711741
+84,No Urban (84),OLR,W m⁻²,12,309.382568,11.346199
+84,No Urban (84),OLR,W m⁻²,13,310.751648,11.742664
+84,No Urban (84),OLR,W m⁻²,14,308.745544,12.927135
+84,No Urban (84),OLR,W m⁻²,15,300.566071,15.719757
+84,No Urban (84),OLR,W m⁻²,16,292.786682,10.968966
+84,No Urban (84),OLR,W m⁻²,17,293.259125,10.179387
+84,No Urban (84),OLR,W m⁻²,18,290.70285,15.480539
+84,No Urban (84),OLR,W m⁻²,19,285.17511,16.015522
+84,No Urban (84),OLR,W m⁻²,20,285.334656,7.392639
+84,No Urban (84),OLR,W m⁻²,21,285.076233,5.017897
+84,No Urban (84),OLR,W m⁻²,22,283.542694,5.335362
+84,No Urban (84),OLR,W m⁻²,23,283.183136,4.415622
+84,No Urban (84),U10,m s⁻¹,0,-0.263966,1.22117
+84,No Urban (84),U10,m s⁻¹,1,-0.280309,1.222499
+84,No Urban (84),U10,m s⁻¹,2,-0.33306,1.186918
+84,No Urban (84),U10,m s⁻¹,3,-0.368846,1.149534
+84,No Urban (84),U10,m s⁻¹,4,-0.419142,1.172378
+84,No Urban (84),U10,m s⁻¹,5,-0.441643,1.175573
+84,No Urban (84),U10,m s⁻¹,6,-0.488865,1.141461
+84,No Urban (84),U10,m s⁻¹,7,-0.286034,0.959946
+84,No Urban (84),U10,m s⁻¹,8,0.03722,0.915756
+84,No Urban (84),U10,m s⁻¹,9,0.258636,0.928408
+84,No Urban (84),U10,m s⁻¹,10,0.64322,1.11579
+84,No Urban (84),U10,m s⁻¹,11,1.310147,1.444255
+84,No Urban (84),U10,m s⁻¹,12,1.919829,1.851066
+84,No Urban (84),U10,m s⁻¹,13,2.419833,2.148639
+84,No Urban (84),U10,m s⁻¹,14,2.992743,2.318702
+84,No Urban (84),U10,m s⁻¹,15,3.571877,2.522103
+84,No Urban (84),U10,m s⁻¹,16,4.062675,2.508939
+84,No Urban (84),U10,m s⁻¹,17,4.164605,2.285352
+84,No Urban (84),U10,m s⁻¹,18,3.831789,2.177996
+84,No Urban (84),U10,m s⁻¹,19,3.070493,1.982857
+84,No Urban (84),U10,m s⁻¹,20,1.822413,1.787139
+84,No Urban (84),U10,m s⁻¹,21,0.739022,1.70148
+84,No Urban (84),U10,m s⁻¹,22,0.150523,1.508771
+84,No Urban (84),U10,m s⁻¹,23,-0.19188,1.321948
+84,No Urban (84),V10,m s⁻¹,0,-0.172021,1.19259
+84,No Urban (84),V10,m s⁻¹,1,-0.192046,1.263019
+84,No Urban (84),V10,m s⁻¹,2,-0.135911,1.221221
+84,No Urban (84),V10,m s⁻¹,3,-0.201331,1.124637
+84,No Urban (84),V10,m s⁻¹,4,-0.153916,1.164539
+84,No Urban (84),V10,m s⁻¹,5,-0.177147,1.221828
+84,No Urban (84),V10,m s⁻¹,6,-0.239936,1.185767
+84,No Urban (84),V10,m s⁻¹,7,-0.165555,0.960647
+84,No Urban (84),V10,m s⁻¹,8,0.219564,1.031856
+84,No Urban (84),V10,m s⁻¹,9,0.614647,1.136941
+84,No Urban (84),V10,m s⁻¹,10,1.087583,1.157823
+84,No Urban (84),V10,m s⁻¹,11,1.664867,1.263539
+84,No Urban (84),V10,m s⁻¹,12,2.027084,1.465116
+84,No Urban (84),V10,m s⁻¹,13,2.071446,1.849933
+84,No Urban (84),V10,m s⁻¹,14,2.200527,1.983273
+84,No Urban (84),V10,m s⁻¹,15,2.208028,2.066796
+84,No Urban (84),V10,m s⁻¹,16,1.900091,2.174767
+84,No Urban (84),V10,m s⁻¹,17,1.676541,2.208254
+84,No Urban (84),V10,m s⁻¹,18,1.358135,2.135994
+84,No Urban (84),V10,m s⁻¹,19,1.06746,1.872565
+84,No Urban (84),V10,m s⁻¹,20,0.79639,1.601462
+84,No Urban (84),V10,m s⁻¹,21,0.495364,1.410479
+84,No Urban (84),V10,m s⁻¹,22,0.165578,1.244255
+84,No Urban (84),V10,m s⁻¹,23,-0.043917,1.22715
+84,No Urban (84),PBLH,m,0,62.542828,31.386745
+84,No Urban (84),PBLH,m,1,58.964783,30.564663
+84,No Urban (84),PBLH,m,2,55.056267,27.018549
+84,No Urban (84),PBLH,m,3,53.555508,26.728054
+84,No Urban (84),PBLH,m,4,52.922802,26.408422
+84,No Urban (84),PBLH,m,5,51.711166,25.570751
+84,No Urban (84),PBLH,m,6,51.045624,23.408777
+84,No Urban (84),PBLH,m,7,75.533836,39.362377
+84,No Urban (84),PBLH,m,8,214.31543,56.168022
+84,No Urban (84),PBLH,m,9,362.718689,85.690384
+84,No Urban (84),PBLH,m,10,500.468445,135.946243
+84,No Urban (84),PBLH,m,11,652.340759,253.245316
+84,No Urban (84),PBLH,m,12,818.74353,386.610718
+84,No Urban (84),PBLH,m,13,969.427917,496.951477
+84,No Urban (84),PBLH,m,14,1021.664795,555.395935
+84,No Urban (84),PBLH,m,15,852.704285,573.364502
+84,No Urban (84),PBLH,m,16,653.748352,443.828186
+84,No Urban (84),PBLH,m,17,527.483398,357.224915
+84,No Urban (84),PBLH,m,18,385.967834,255.460648
+84,No Urban (84),PBLH,m,19,234.039551,148.67189
+84,No Urban (84),PBLH,m,20,111.08683,64.215805
+84,No Urban (84),PBLH,m,21,81.471054,56.079536
+84,No Urban (84),PBLH,m,22,73.128014,37.605927
+84,No Urban (84),PBLH,m,23,67.363815,33.241039
+84,No Urban (84),VEGFRA,%,0,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,1,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,2,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,3,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,4,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,5,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,6,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,7,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,8,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,9,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,10,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,11,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,12,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,13,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,14,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,15,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,16,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,17,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,18,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,19,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,20,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,21,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,22,42.127087,13.590126
+84,No Urban (84),VEGFRA,%,23,42.127087,13.590126
+84,No Urban (84),ALBEDO,–,0,0.256918,0.020385
+84,No Urban (84),ALBEDO,–,1,0.256918,0.020385
+84,No Urban (84),ALBEDO,–,2,0.256918,0.020385
+84,No Urban (84),ALBEDO,–,3,0.256918,0.020385
+84,No Urban (84),ALBEDO,–,4,0.256918,0.020385
+84,No Urban (84),ALBEDO,–,5,0.256918,0.020385
+84,No Urban (84),ALBEDO,–,6,0.256579,0.021723
+84,No Urban (84),ALBEDO,–,7,0.256242,0.023196
+84,No Urban (84),ALBEDO,–,8,0.256034,0.024148
+84,No Urban (84),ALBEDO,–,9,0.255916,0.024691
+84,No Urban (84),ALBEDO,–,10,0.255866,0.024951
+84,No Urban (84),ALBEDO,–,11,0.255835,0.025088
+84,No Urban (84),ALBEDO,–,12,0.25581,0.025219
+84,No Urban (84),ALBEDO,–,13,0.255787,0.025336
+84,No Urban (84),ALBEDO,–,14,0.255814,0.025206
+84,No Urban (84),ALBEDO,–,15,0.255838,0.025074
+84,No Urban (84),ALBEDO,–,16,0.25587,0.024934
+84,No Urban (84),ALBEDO,–,17,0.255929,0.024643
+84,No Urban (84),ALBEDO,–,18,0.256052,0.024067
+84,No Urban (84),ALBEDO,–,19,0.256276,0.023044
+84,No Urban (84),ALBEDO,–,20,0.256704,0.021489
+84,No Urban (84),ALBEDO,–,21,0.256918,0.020385
+84,No Urban (84),ALBEDO,–,22,0.256918,0.020385
+84,No Urban (84),ALBEDO,–,23,0.256918,0.020385
+84,No Urban (84),EMISS,–,0,0.939246,0.004961
+84,No Urban (84),EMISS,–,1,0.939246,0.004961
+84,No Urban (84),EMISS,–,2,0.939246,0.004961
+84,No Urban (84),EMISS,–,3,0.939246,0.004961
+84,No Urban (84),EMISS,–,4,0.939246,0.004961
+84,No Urban (84),EMISS,–,5,0.939246,0.004961
+84,No Urban (84),EMISS,–,6,0.939246,0.004961
+84,No Urban (84),EMISS,–,7,0.939246,0.004961
+84,No Urban (84),EMISS,–,8,0.939246,0.004961
+84,No Urban (84),EMISS,–,9,0.939246,0.004961
+84,No Urban (84),EMISS,–,10,0.939246,0.004961
+84,No Urban (84),EMISS,–,11,0.939246,0.004961
+84,No Urban (84),EMISS,–,12,0.939246,0.004961
+84,No Urban (84),EMISS,–,13,0.939246,0.004961
+84,No Urban (84),EMISS,–,14,0.939246,0.004961
+84,No Urban (84),EMISS,–,15,0.939246,0.004961
+84,No Urban (84),EMISS,–,16,0.939246,0.004961
+84,No Urban (84),EMISS,–,17,0.939246,0.004961
+84,No Urban (84),EMISS,–,18,0.939246,0.004961
+84,No Urban (84),EMISS,–,19,0.939246,0.004961
+84,No Urban (84),EMISS,–,20,0.939246,0.004961
+84,No Urban (84),EMISS,–,21,0.939246,0.004961
+84,No Urban (84),EMISS,–,22,0.939246,0.004961
+84,No Urban (84),EMISS,–,23,0.939246,0.004961
+84,No Urban (84),SMOIS_L0,m³ m⁻³,0,0.072775,0.029152
+84,No Urban (84),SMOIS_L0,m³ m⁻³,1,0.07279,0.029145
+84,No Urban (84),SMOIS_L0,m³ m⁻³,2,0.072807,0.029138
+84,No Urban (84),SMOIS_L0,m³ m⁻³,3,0.072825,0.029131
+84,No Urban (84),SMOIS_L0,m³ m⁻³,4,0.072847,0.029124
+84,No Urban (84),SMOIS_L0,m³ m⁻³,5,0.072871,0.029117
+84,No Urban (84),SMOIS_L0,m³ m⁻³,6,0.072896,0.029112
+84,No Urban (84),SMOIS_L0,m³ m⁻³,7,0.072896,0.02911
+84,No Urban (84),SMOIS_L0,m³ m⁻³,8,0.072881,0.029107
+84,No Urban (84),SMOIS_L0,m³ m⁻³,9,0.072854,0.029101
+84,No Urban (84),SMOIS_L0,m³ m⁻³,10,0.072812,0.029089
+84,No Urban (84),SMOIS_L0,m³ m⁻³,11,0.072758,0.029076
+84,No Urban (84),SMOIS_L0,m³ m⁻³,12,0.0727,0.029071
+84,No Urban (84),SMOIS_L0,m³ m⁻³,13,0.072629,0.029061
+84,No Urban (84),SMOIS_L0,m³ m⁻³,14,0.072544,0.029039
+84,No Urban (84),SMOIS_L0,m³ m⁻³,15,0.072462,0.029017
+84,No Urban (84),SMOIS_L0,m³ m⁻³,16,0.072388,0.028998
+84,No Urban (84),SMOIS_L0,m³ m⁻³,17,0.072324,0.028981
+84,No Urban (84),SMOIS_L0,m³ m⁻³,18,0.072275,0.028968
+84,No Urban (84),SMOIS_L0,m³ m⁻³,19,0.072244,0.02896
+84,No Urban (84),SMOIS_L0,m³ m⁻³,20,0.072233,0.028956
+84,No Urban (84),SMOIS_L0,m³ m⁻³,21,0.072235,0.028954
+84,No Urban (84),SMOIS_L0,m³ m⁻³,22,0.072241,0.028949
+84,No Urban (84),SMOIS_L0,m³ m⁻³,23,0.072249,0.028944
+84,No Urban (84),SMOIS_L1,m³ m⁻³,0,0.158743,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,1,0.158743,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,2,0.158743,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,3,0.158743,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,4,0.158743,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,5,0.158743,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,6,0.158743,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,7,0.158737,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,8,0.158706,0.030005
+84,No Urban (84),SMOIS_L1,m³ m⁻³,9,0.158641,0.030006
+84,No Urban (84),SMOIS_L1,m³ m⁻³,10,0.158547,0.030009
+84,No Urban (84),SMOIS_L1,m³ m⁻³,11,0.158435,0.030013
+84,No Urban (84),SMOIS_L1,m³ m⁻³,12,0.15831,0.030017
+84,No Urban (84),SMOIS_L1,m³ m⁻³,13,0.158178,0.030022
+84,No Urban (84),SMOIS_L1,m³ m⁻³,14,0.158046,0.030027
+84,No Urban (84),SMOIS_L1,m³ m⁻³,15,0.157921,0.030031
+84,No Urban (84),SMOIS_L1,m³ m⁻³,16,0.157808,0.030034
+84,No Urban (84),SMOIS_L1,m³ m⁻³,17,0.157708,0.030036
+84,No Urban (84),SMOIS_L1,m³ m⁻³,18,0.15763,0.030037
+84,No Urban (84),SMOIS_L1,m³ m⁻³,19,0.157581,0.030036
+84,No Urban (84),SMOIS_L1,m³ m⁻³,20,0.157566,0.030035
+84,No Urban (84),SMOIS_L1,m³ m⁻³,21,0.157566,0.030036
+84,No Urban (84),SMOIS_L1,m³ m⁻³,22,0.157566,0.030036
+84,No Urban (84),SMOIS_L1,m³ m⁻³,23,0.157566,0.030036
+84,No Urban (84),SMOIS_L2,m³ m⁻³,0,0.179712,0.029613
+84,No Urban (84),SMOIS_L2,m³ m⁻³,1,0.179704,0.029609
+84,No Urban (84),SMOIS_L2,m³ m⁻³,2,0.179696,0.029605
+84,No Urban (84),SMOIS_L2,m³ m⁻³,3,0.179688,0.029602
+84,No Urban (84),SMOIS_L2,m³ m⁻³,4,0.179681,0.029598
+84,No Urban (84),SMOIS_L2,m³ m⁻³,5,0.179674,0.029594
+84,No Urban (84),SMOIS_L2,m³ m⁻³,6,0.179667,0.02959
+84,No Urban (84),SMOIS_L2,m³ m⁻³,7,0.179649,0.029586
+84,No Urban (84),SMOIS_L2,m³ m⁻³,8,0.179599,0.029584
+84,No Urban (84),SMOIS_L2,m³ m⁻³,9,0.179513,0.029586
+84,No Urban (84),SMOIS_L2,m³ m⁻³,10,0.179395,0.029591
+84,No Urban (84),SMOIS_L2,m³ m⁻³,11,0.179253,0.029598
+84,No Urban (84),SMOIS_L2,m³ m⁻³,12,0.179096,0.029607
+84,No Urban (84),SMOIS_L2,m³ m⁻³,13,0.178935,0.029617
+84,No Urban (84),SMOIS_L2,m³ m⁻³,14,0.178775,0.029627
+84,No Urban (84),SMOIS_L2,m³ m⁻³,15,0.17862,0.029636
+84,No Urban (84),SMOIS_L2,m³ m⁻³,16,0.178476,0.029643
+84,No Urban (84),SMOIS_L2,m³ m⁻³,17,0.178352,0.029648
+84,No Urban (84),SMOIS_L2,m³ m⁻³,18,0.178251,0.02965
+84,No Urban (84),SMOIS_L2,m³ m⁻³,19,0.178182,0.029649
+84,No Urban (84),SMOIS_L2,m³ m⁻³,20,0.178155,0.029645
+84,No Urban (84),SMOIS_L2,m³ m⁻³,21,0.178147,0.029641
+84,No Urban (84),SMOIS_L2,m³ m⁻³,22,0.17814,0.029638
+84,No Urban (84),SMOIS_L2,m³ m⁻³,23,0.178133,0.029634
+84,No Urban (84),SMOIS_L3,m³ m⁻³,0,0.186247,0.028056
+84,No Urban (84),SMOIS_L3,m³ m⁻³,1,0.186248,0.028056
+84,No Urban (84),SMOIS_L3,m³ m⁻³,2,0.18625,0.028057
+84,No Urban (84),SMOIS_L3,m³ m⁻³,3,0.186252,0.028057
+84,No Urban (84),SMOIS_L3,m³ m⁻³,4,0.186253,0.028057
+84,No Urban (84),SMOIS_L3,m³ m⁻³,5,0.186255,0.028058
+84,No Urban (84),SMOIS_L3,m³ m⁻³,6,0.186256,0.028058
+84,No Urban (84),SMOIS_L3,m³ m⁻³,7,0.186258,0.028059
+84,No Urban (84),SMOIS_L3,m³ m⁻³,8,0.186259,0.028059
+84,No Urban (84),SMOIS_L3,m³ m⁻³,9,0.186261,0.028059
+84,No Urban (84),SMOIS_L3,m³ m⁻³,10,0.186262,0.02806
+84,No Urban (84),SMOIS_L3,m³ m⁻³,11,0.186263,0.02806
+84,No Urban (84),SMOIS_L3,m³ m⁻³,12,0.186265,0.028061
+84,No Urban (84),SMOIS_L3,m³ m⁻³,13,0.186266,0.028061
+84,No Urban (84),SMOIS_L3,m³ m⁻³,14,0.186267,0.028061
+84,No Urban (84),SMOIS_L3,m³ m⁻³,15,0.186269,0.028062
+84,No Urban (84),SMOIS_L3,m³ m⁻³,16,0.18627,0.028062
+84,No Urban (84),SMOIS_L3,m³ m⁻³,17,0.186271,0.028062
+84,No Urban (84),SMOIS_L3,m³ m⁻³,18,0.186272,0.028063
+84,No Urban (84),SMOIS_L3,m³ m⁻³,19,0.186274,0.028063
+84,No Urban (84),SMOIS_L3,m³ m⁻³,20,0.186275,0.028063
+84,No Urban (84),SMOIS_L3,m³ m⁻³,21,0.186276,0.028064
+84,No Urban (84),SMOIS_L3,m³ m⁻³,22,0.186277,0.028064
+84,No Urban (84),SMOIS_L3,m³ m⁻³,23,0.186279,0.028064
+84,No Urban (84),WSPD,m s⁻¹,0,1.63837,0.962032
+84,No Urban (84),WSPD,m s⁻¹,1,1.620862,0.997134
+84,No Urban (84),WSPD,m s⁻¹,2,1.587985,0.930606
+84,No Urban (84),WSPD,m s⁻¹,3,1.502059,0.920198
+84,No Urban (84),WSPD,m s⁻¹,4,1.567738,0.946438
+84,No Urban (84),WSPD,m s⁻¹,5,1.59518,0.981494
+84,No Urban (84),WSPD,m s⁻¹,6,1.54237,0.95291
+84,No Urban (84),WSPD,m s⁻¹,7,1.20092,0.850593
+84,No Urban (84),WSPD,m s⁻¹,8,1.269388,0.796686
+84,No Urban (84),WSPD,m s⁻¹,9,1.576559,0.847986
+84,No Urban (84),WSPD,m s⁻¹,10,2.038397,0.87334
+84,No Urban (84),WSPD,m s⁻¹,11,2.837954,1.027004
+84,No Urban (84),WSPD,m s⁻¹,12,3.654428,1.295654
+84,No Urban (84),WSPD,m s⁻¹,13,4.501954,1.418542
+84,No Urban (84),WSPD,m s⁻¹,14,5.092403,1.337977
+84,No Urban (84),WSPD,m s⁻¹,15,5.711593,1.418539
+84,No Urban (84),WSPD,m s⁻¹,16,5.817719,1.448292
+84,No Urban (84),WSPD,m s⁻¹,17,5.537482,1.461202
+84,No Urban (84),WSPD,m s⁻¹,18,5.164572,1.399173
+84,No Urban (84),WSPD,m s⁻¹,19,4.327637,1.274144
+84,No Urban (84),WSPD,m s⁻¹,20,3.121987,1.200564
+84,No Urban (84),WSPD,m s⁻¹,21,2.406546,1.117733
+84,No Urban (84),WSPD,m s⁻¹,22,1.993176,0.994745
+84,No Urban (84),WSPD,m s⁻¹,23,1.806938,0.979477
+84,No Urban (84),CLDFRA,–,0,0.000273,0.003995
+84,No Urban (84),CLDFRA,–,1,0.000971,0.007365
+84,No Urban (84),CLDFRA,–,2,0.003694,0.012575
+84,No Urban (84),CLDFRA,–,3,0.00699,0.018985
+84,No Urban (84),CLDFRA,–,4,0.009707,0.024677
+84,No Urban (84),CLDFRA,–,5,0.012928,0.028418
+84,No Urban (84),CLDFRA,–,6,0.019248,0.038399
+84,No Urban (84),CLDFRA,–,7,0.022246,0.04584
+84,No Urban (84),CLDFRA,–,8,0.003808,0.015978
+84,No Urban (84),CLDFRA,–,9,0.00027,0.003373
+84,No Urban (84),CLDFRA,–,10,9.8e-05,0.002151
+84,No Urban (84),CLDFRA,–,11,0.0,0.0
+84,No Urban (84),CLDFRA,–,12,0.0,0.0
+84,No Urban (84),CLDFRA,–,13,1e-06,0.000169
+84,No Urban (84),CLDFRA,–,14,1e-06,0.000169
+84,No Urban (84),CLDFRA,–,15,3e-06,0.000238
+84,No Urban (84),CLDFRA,–,16,7e-06,0.00053
+84,No Urban (84),CLDFRA,–,17,6e-06,0.000576
+84,No Urban (84),CLDFRA,–,18,9e-06,0.000674
+84,No Urban (84),CLDFRA,–,19,2.6e-05,0.001384
+84,No Urban (84),CLDFRA,–,20,0.000174,0.002812
+84,No Urban (84),CLDFRA,–,21,0.000158,0.001992
+84,No Urban (84),CLDFRA,–,22,3.3e-05,0.000808
+84,No Urban (84),CLDFRA,–,23,9e-06,0.000576
+84,No Urban (84),SWUPT,W m⁻²,0,0.0,0.0
+84,No Urban (84),SWUPT,W m⁻²,1,0.0,0.0
+84,No Urban (84),SWUPT,W m⁻²,2,0.0,0.0
+84,No Urban (84),SWUPT,W m⁻²,3,0.0,0.0
+84,No Urban (84),SWUPT,W m⁻²,4,0.0,0.0
+84,No Urban (84),SWUPT,W m⁻²,5,0.0,0.0
+84,No Urban (84),SWUPT,W m⁻²,6,12.557986,1.725585
+84,No Urban (84),SWUPT,W m⁻²,7,84.202721,14.982013
+84,No Urban (84),SWUPT,W m⁻²,8,140.590759,21.426838
+84,No Urban (84),SWUPT,W m⁻²,9,188.565155,26.538675
+84,No Urban (84),SWUPT,W m⁻²,10,230.729996,31.627039
+84,No Urban (84),SWUPT,W m⁻²,11,265.420715,38.164658
+84,No Urban (84),SWUPT,W m⁻²,12,282.036865,39.03492
+84,No Urban (84),SWUPT,W m⁻²,13,282.879852,30.960516
+84,No Urban (84),SWUPT,W m⁻²,14,278.91803,36.905472
+84,No Urban (84),SWUPT,W m⁻²,15,275.954224,53.624413
+84,No Urban (84),SWUPT,W m⁻²,16,245.554626,35.93507
+84,No Urban (84),SWUPT,W m⁻²,17,192.368835,22.874403
+84,No Urban (84),SWUPT,W m⁻²,18,138.950317,22.918976
+84,No Urban (84),SWUPT,W m⁻²,19,80.232338,13.699658
+84,No Urban (84),SWUPT,W m⁻²,20,3.654228,1.058835
+84,No Urban (84),SWUPT,W m⁻²,21,0.0,0.0
+84,No Urban (84),SWUPT,W m⁻²,22,0.0,0.0
+84,No Urban (84),SWUPT,W m⁻²,23,0.0,0.0
+7c1,Current Climate (7c1),T2,°C,0,296.232941,1.323202
+7c1,Current Climate (7c1),T2,°C,1,295.914856,1.34326
+7c1,Current Climate (7c1),T2,°C,2,295.608185,1.388424
+7c1,Current Climate (7c1),T2,°C,3,295.327789,1.416623
+7c1,Current Climate (7c1),T2,°C,4,295.160126,1.469902
+7c1,Current Climate (7c1),T2,°C,5,295.151001,1.498472
+7c1,Current Climate (7c1),T2,°C,6,295.300629,1.461409
+7c1,Current Climate (7c1),T2,°C,7,295.996246,1.2584
+7c1,Current Climate (7c1),T2,°C,8,297.417297,1.17855
+7c1,Current Climate (7c1),T2,°C,9,299.592957,1.294824
+7c1,Current Climate (7c1),T2,°C,10,301.647552,1.536683
+7c1,Current Climate (7c1),T2,°C,11,303.623718,1.937437
+7c1,Current Climate (7c1),T2,°C,12,304.893433,2.345136
+7c1,Current Climate (7c1),T2,°C,13,305.611511,2.731128
+7c1,Current Climate (7c1),T2,°C,14,305.774261,2.997309
+7c1,Current Climate (7c1),T2,°C,15,305.274414,3.22617
+7c1,Current Climate (7c1),T2,°C,16,304.551361,3.276523
+7c1,Current Climate (7c1),T2,°C,17,303.807922,3.124153
+7c1,Current Climate (7c1),T2,°C,18,302.642609,2.8313
+7c1,Current Climate (7c1),T2,°C,19,301.242401,2.464707
+7c1,Current Climate (7c1),T2,°C,20,299.563751,2.101388
+7c1,Current Climate (7c1),T2,°C,21,298.401306,1.750476
+7c1,Current Climate (7c1),T2,°C,22,297.618896,1.524263
+7c1,Current Climate (7c1),T2,°C,23,297.099884,1.385354
+7c1,Current Climate (7c1),TSK,°C,0,293.236511,1.533251
+7c1,Current Climate (7c1),TSK,°C,1,292.782104,1.557129
+7c1,Current Climate (7c1),TSK,°C,2,292.328278,1.555005
+7c1,Current Climate (7c1),TSK,°C,3,291.937469,1.563777
+7c1,Current Climate (7c1),TSK,°C,4,291.703491,1.606043
+7c1,Current Climate (7c1),TSK,°C,5,291.574738,1.647699
+7c1,Current Climate (7c1),TSK,°C,6,291.775238,1.567788
+7c1,Current Climate (7c1),TSK,°C,7,296.170441,1.262733
+7c1,Current Climate (7c1),TSK,°C,8,300.919769,1.318193
+7c1,Current Climate (7c1),TSK,°C,9,305.772614,1.538127
+7c1,Current Climate (7c1),TSK,°C,10,310.04129,1.860497
+7c1,Current Climate (7c1),TSK,°C,11,313.211731,2.352488
+7c1,Current Climate (7c1),TSK,°C,12,315.303711,2.69145
+7c1,Current Climate (7c1),TSK,°C,13,316.264862,2.949148
+7c1,Current Climate (7c1),TSK,°C,14,315.694031,3.167881
+7c1,Current Climate (7c1),TSK,°C,15,313.907288,3.236962
+7c1,Current Climate (7c1),TSK,°C,16,311.919342,3.049271
+7c1,Current Climate (7c1),TSK,°C,17,309.565521,2.811256
+7c1,Current Climate (7c1),TSK,°C,18,306.32074,2.517401
+7c1,Current Climate (7c1),TSK,°C,19,302.542694,2.150136
+7c1,Current Climate (7c1),TSK,°C,20,298.13623,2.06184
+7c1,Current Climate (7c1),TSK,°C,21,296.216309,1.802435
+7c1,Current Climate (7c1),TSK,°C,22,294.985443,1.630574
+7c1,Current Climate (7c1),TSK,°C,23,294.246735,1.530303
+7c1,Current Climate (7c1),HFX,W m⁻²,0,-1.982495,15.333399
+7c1,Current Climate (7c1),HFX,W m⁻²,1,-2.485732,15.757666
+7c1,Current Climate (7c1),HFX,W m⁻²,2,-1.451424,15.131279
+7c1,Current Climate (7c1),HFX,W m⁻²,3,-0.44584,15.298035
+7c1,Current Climate (7c1),HFX,W m⁻²,4,2.620409,19.063412
+7c1,Current Climate (7c1),HFX,W m⁻²,5,9.825021,26.53825
+7c1,Current Climate (7c1),HFX,W m⁻²,6,17.267246,33.730362
+7c1,Current Climate (7c1),HFX,W m⁻²,7,47.368416,41.068108
+7c1,Current Climate (7c1),HFX,W m⁻²,8,114.300461,45.439983
+7c1,Current Climate (7c1),HFX,W m⁻²,9,202.714355,51.468285
+7c1,Current Climate (7c1),HFX,W m⁻²,10,294.073669,61.45644
+7c1,Current Climate (7c1),HFX,W m⁻²,11,373.583984,73.918106
+7c1,Current Climate (7c1),HFX,W m⁻²,12,443.630035,84.643608
+7c1,Current Climate (7c1),HFX,W m⁻²,13,485.37796,87.288864
+7c1,Current Climate (7c1),HFX,W m⁻²,14,479.562469,98.880844
+7c1,Current Climate (7c1),HFX,W m⁻²,15,433.452209,99.790909
+7c1,Current Climate (7c1),HFX,W m⁻²,16,365.758728,86.016129
+7c1,Current Climate (7c1),HFX,W m⁻²,17,276.257111,71.811356
+7c1,Current Climate (7c1),HFX,W m⁻²,18,161.415985,51.337395
+7c1,Current Climate (7c1),HFX,W m⁻²,19,66.798866,35.938583
+7c1,Current Climate (7c1),HFX,W m⁻²,20,15.212905,26.059246
+7c1,Current Climate (7c1),HFX,W m⁻²,21,7.407846,21.070702
+7c1,Current Climate (7c1),HFX,W m⁻²,22,3.135695,17.062799
+7c1,Current Climate (7c1),HFX,W m⁻²,23,0.286629,14.923924
+7c1,Current Climate (7c1),LH,W m⁻²,0,0.446114,1.813139
+7c1,Current Climate (7c1),LH,W m⁻²,1,0.345383,1.907765
+7c1,Current Climate (7c1),LH,W m⁻²,2,0.228833,1.973898
+7c1,Current Climate (7c1),LH,W m⁻²,3,0.124429,1.982244
+7c1,Current Climate (7c1),LH,W m⁻²,4,0.015657,2.096674
+7c1,Current Climate (7c1),LH,W m⁻²,5,-0.068045,2.091748
+7c1,Current Climate (7c1),LH,W m⁻²,6,0.599612,2.136747
+7c1,Current Climate (7c1),LH,W m⁻²,7,15.357468,10.810843
+7c1,Current Climate (7c1),LH,W m⁻²,8,34.878452,22.819818
+7c1,Current Climate (7c1),LH,W m⁻²,9,52.829868,34.635414
+7c1,Current Climate (7c1),LH,W m⁻²,10,67.929947,45.226471
+7c1,Current Climate (7c1),LH,W m⁻²,11,78.21669,53.046234
+7c1,Current Climate (7c1),LH,W m⁻²,12,84.070717,57.711693
+7c1,Current Climate (7c1),LH,W m⁻²,13,85.636215,59.191956
+7c1,Current Climate (7c1),LH,W m⁻²,14,82.486801,57.693733
+7c1,Current Climate (7c1),LH,W m⁻²,15,75.842537,52.926476
+7c1,Current Climate (7c1),LH,W m⁻²,16,67.610855,46.025558
+7c1,Current Climate (7c1),LH,W m⁻²,17,56.806564,37.895256
+7c1,Current Climate (7c1),LH,W m⁻²,18,41.259903,27.001995
+7c1,Current Climate (7c1),LH,W m⁻²,19,21.958879,13.733709
+7c1,Current Climate (7c1),LH,W m⁻²,20,1.946229,2.157411
+7c1,Current Climate (7c1),LH,W m⁻²,21,1.116594,2.052915
+7c1,Current Climate (7c1),LH,W m⁻²,22,0.832403,1.895647
+7c1,Current Climate (7c1),LH,W m⁻²,23,0.655762,1.677094
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,0,44.132412,13.158931
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,1,42.451839,13.207781
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,2,42.269054,12.288666
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,3,41.814613,12.043625
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,4,39.72126,13.074903
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,5,36.786869,13.820091
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,6,26.77235,12.172415
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,7,-60.390293,20.339258
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,8,-127.974144,38.707333
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,9,-173.653763,51.7682
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,10,-202.073395,60.991646
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,11,-211.248459,68.172836
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,12,-205.989502,68.613937
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,13,-190.000198,64.070107
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,14,-161.681442,63.41095
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,15,-125.612663,56.829628
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,16,-98.965195,46.000496
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,17,-71.480835,36.074699
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,18,-29.794098,28.263309
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,19,15.063416,18.232168
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,20,60.60907,16.008415
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,21,52.602734,13.409973
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,22,47.93858,12.470854
+7c1,Current Climate (7c1),GRDFLX,W m⁻²,23,45.106777,12.167583
+7c1,Current Climate (7c1),SWDNB,W m⁻²,0,0.0,0.0
+7c1,Current Climate (7c1),SWDNB,W m⁻²,1,0.0,0.0
+7c1,Current Climate (7c1),SWDNB,W m⁻²,2,0.0,0.0
+7c1,Current Climate (7c1),SWDNB,W m⁻²,3,0.0,0.0
+7c1,Current Climate (7c1),SWDNB,W m⁻²,4,0.0,0.0
+7c1,Current Climate (7c1),SWDNB,W m⁻²,5,0.0,0.0
+7c1,Current Climate (7c1),SWDNB,W m⁻²,6,13.170532,1.716502
+7c1,Current Climate (7c1),SWDNB,W m⁻²,7,186.300323,11.128853
+7c1,Current Climate (7c1),SWDNB,W m⁻²,8,392.368286,18.094278
+7c1,Current Climate (7c1),SWDNB,W m⁻²,9,596.304932,20.063835
+7c1,Current Climate (7c1),SWDNB,W m⁻²,10,773.811646,19.949238
+7c1,Current Climate (7c1),SWDNB,W m⁻²,11,905.535095,27.709141
+7c1,Current Climate (7c1),SWDNB,W m⁻²,12,992.182739,26.998951
+7c1,Current Climate (7c1),SWDNB,W m⁻²,13,1023.731201,18.99238
+7c1,Current Climate (7c1),SWDNB,W m⁻²,14,969.901245,56.850147
+7c1,Current Climate (7c1),SWDNB,W m⁻²,15,849.965759,62.165913
+7c1,Current Climate (7c1),SWDNB,W m⁻²,16,721.262756,35.399853
+7c1,Current Climate (7c1),SWDNB,W m⁻²,17,567.306458,18.301516
+7c1,Current Climate (7c1),SWDNB,W m⁻²,18,365.512054,24.002918
+7c1,Current Climate (7c1),SWDNB,W m⁻²,19,164.433548,10.893503
+7c1,Current Climate (7c1),SWDNB,W m⁻²,20,4.001167,1.25369
+7c1,Current Climate (7c1),SWDNB,W m⁻²,21,0.0,0.0
+7c1,Current Climate (7c1),SWDNB,W m⁻²,22,0.0,0.0
+7c1,Current Climate (7c1),SWDNB,W m⁻²,23,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,0,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,1,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,2,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,3,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,4,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,5,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,6,2.31016,0.545855
+7c1,Current Climate (7c1),SWUPB,W m⁻²,7,31.239744,6.355401
+7c1,Current Climate (7c1),SWUPB,W m⁻²,8,63.107052,13.925873
+7c1,Current Climate (7c1),SWUPB,W m⁻²,9,93.110405,21.550074
+7c1,Current Climate (7c1),SWUPB,W m⁻²,10,119.024025,28.18417
+7c1,Current Climate (7c1),SWUPB,W m⁻²,11,138.165588,33.828758
+7c1,Current Climate (7c1),SWUPB,W m⁻²,12,150.020782,36.68924
+7c1,Current Climate (7c1),SWUPB,W m⁻²,13,153.299881,37.341301
+7c1,Current Climate (7c1),SWUPB,W m⁻²,14,146.538177,38.015308
+7c1,Current Climate (7c1),SWUPB,W m⁻²,15,129.438583,34.266258
+7c1,Current Climate (7c1),SWUPB,W m⁻²,16,110.842636,27.083069
+7c1,Current Climate (7c1),SWUPB,W m⁻²,17,88.368141,20.204908
+7c1,Current Climate (7c1),SWUPB,W m⁻²,18,58.470573,13.159349
+7c1,Current Climate (7c1),SWUPB,W m⁻²,19,27.413239,5.542544
+7c1,Current Climate (7c1),SWUPB,W m⁻²,20,0.689473,0.234011
+7c1,Current Climate (7c1),SWUPB,W m⁻²,21,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,22,0.0,0.0
+7c1,Current Climate (7c1),SWUPB,W m⁻²,23,0.0,0.0
+7c1,Current Climate (7c1),LWDNB,W m⁻²,0,351.552826,4.947278
+7c1,Current Climate (7c1),LWDNB,W m⁻²,1,350.285645,4.908372
+7c1,Current Climate (7c1),LWDNB,W m⁻²,2,349.211639,4.928501
+7c1,Current Climate (7c1),LWDNB,W m⁻²,3,348.118744,5.012803
+7c1,Current Climate (7c1),LWDNB,W m⁻²,4,348.151825,6.220856
+7c1,Current Climate (7c1),LWDNB,W m⁻²,5,349.397247,6.832709
+7c1,Current Climate (7c1),LWDNB,W m⁻²,6,349.434387,6.426369
+7c1,Current Climate (7c1),LWDNB,W m⁻²,7,351.723145,6.893443
+7c1,Current Climate (7c1),LWDNB,W m⁻²,8,356.713257,6.393936
+7c1,Current Climate (7c1),LWDNB,W m⁻²,9,363.654602,5.672114
+7c1,Current Climate (7c1),LWDNB,W m⁻²,10,371.82312,6.041372
+7c1,Current Climate (7c1),LWDNB,W m⁻²,11,379.153351,7.511823
+7c1,Current Climate (7c1),LWDNB,W m⁻²,12,384.341949,9.220777
+7c1,Current Climate (7c1),LWDNB,W m⁻²,13,387.515137,10.53474
+7c1,Current Climate (7c1),LWDNB,W m⁻²,14,389.491425,13.009331
+7c1,Current Climate (7c1),LWDNB,W m⁻²,15,389.128448,14.278897
+7c1,Current Climate (7c1),LWDNB,W m⁻²,16,386.045776,14.096472
+7c1,Current Climate (7c1),LWDNB,W m⁻²,17,381.866333,12.900719
+7c1,Current Climate (7c1),LWDNB,W m⁻²,18,377.915314,12.251499
+7c1,Current Climate (7c1),LWDNB,W m⁻²,19,372.608856,10.412476
+7c1,Current Climate (7c1),LWDNB,W m⁻²,20,366.79306,8.809652
+7c1,Current Climate (7c1),LWDNB,W m⁻²,21,362.2995,7.456509
+7c1,Current Climate (7c1),LWDNB,W m⁻²,22,359.773163,6.284228
+7c1,Current Climate (7c1),LWDNB,W m⁻²,23,357.837341,5.598648
+7c1,Current Climate (7c1),LWUPB,W m⁻²,0,413.864105,8.149744
+7c1,Current Climate (7c1),LWUPB,W m⁻²,1,411.471527,8.2719
+7c1,Current Climate (7c1),LWUPB,W m⁻²,2,409.30307,8.225975
+7c1,Current Climate (7c1),LWUPB,W m⁻²,3,407.341858,8.270823
+7c1,Current Climate (7c1),LWUPB,W m⁻²,4,406.156006,8.519485
+7c1,Current Climate (7c1),LWUPB,W m⁻²,5,405.67865,8.772486
+7c1,Current Climate (7c1),LWUPB,W m⁻²,6,405.564423,8.67171
+7c1,Current Climate (7c1),LWUPB,W m⁻²,7,428.202942,6.994627
+7c1,Current Climate (7c1),LWUPB,W m⁻²,8,454.812805,7.644807
+7c1,Current Climate (7c1),LWUPB,W m⁻²,9,483.512543,9.295691
+7c1,Current Climate (7c1),LWUPB,W m⁻²,10,510.713531,11.629171
+7c1,Current Climate (7c1),LWUPB,W m⁻²,11,531.905884,15.116821
+7c1,Current Climate (7c1),LWUPB,W m⁻²,12,546.194092,17.807713
+7c1,Current Climate (7c1),LWUPB,W m⁻²,13,553.522888,19.785049
+7c1,Current Climate (7c1),LWUPB,W m⁻²,14,550.836243,21.209587
+7c1,Current Climate (7c1),LWUPB,W m⁻²,15,539.360413,21.578274
+7c1,Current Climate (7c1),LWUPB,W m⁻²,16,526.037781,20.163332
+7c1,Current Climate (7c1),LWUPB,W m⁻²,17,511.515564,18.261345
+7c1,Current Climate (7c1),LWUPB,W m⁻²,18,491.83609,15.948524
+7c1,Current Climate (7c1),LWUPB,W m⁻²,19,469.278046,13.181493
+7c1,Current Climate (7c1),LWUPB,W m⁻²,20,443.628815,11.585295
+7c1,Current Climate (7c1),LWUPB,W m⁻²,21,431.265747,10.064192
+7c1,Current Climate (7c1),LWUPB,W m⁻²,22,424.536804,8.936917
+7c1,Current Climate (7c1),LWUPB,W m⁻²,23,419.933197,8.273727
+7c1,Current Climate (7c1),GLW,W m⁻²,0,351.552826,4.947278
+7c1,Current Climate (7c1),GLW,W m⁻²,1,350.285645,4.908372
+7c1,Current Climate (7c1),GLW,W m⁻²,2,349.211639,4.928501
+7c1,Current Climate (7c1),GLW,W m⁻²,3,348.118744,5.012803
+7c1,Current Climate (7c1),GLW,W m⁻²,4,348.151825,6.220856
+7c1,Current Climate (7c1),GLW,W m⁻²,5,349.397247,6.832709
+7c1,Current Climate (7c1),GLW,W m⁻²,6,349.434387,6.426369
+7c1,Current Climate (7c1),GLW,W m⁻²,7,351.723145,6.893443
+7c1,Current Climate (7c1),GLW,W m⁻²,8,356.713257,6.393936
+7c1,Current Climate (7c1),GLW,W m⁻²,9,363.654602,5.672114
+7c1,Current Climate (7c1),GLW,W m⁻²,10,371.82312,6.041372
+7c1,Current Climate (7c1),GLW,W m⁻²,11,379.153351,7.511823
+7c1,Current Climate (7c1),GLW,W m⁻²,12,384.341949,9.220777
+7c1,Current Climate (7c1),GLW,W m⁻²,13,387.515137,10.53474
+7c1,Current Climate (7c1),GLW,W m⁻²,14,389.491425,13.009331
+7c1,Current Climate (7c1),GLW,W m⁻²,15,389.128448,14.278897
+7c1,Current Climate (7c1),GLW,W m⁻²,16,386.045776,14.096472
+7c1,Current Climate (7c1),GLW,W m⁻²,17,381.866333,12.900719
+7c1,Current Climate (7c1),GLW,W m⁻²,18,377.915314,12.251499
+7c1,Current Climate (7c1),GLW,W m⁻²,19,372.608856,10.412476
+7c1,Current Climate (7c1),GLW,W m⁻²,20,366.79306,8.809652
+7c1,Current Climate (7c1),GLW,W m⁻²,21,362.2995,7.456509
+7c1,Current Climate (7c1),GLW,W m⁻²,22,359.773163,6.284228
+7c1,Current Climate (7c1),GLW,W m⁻²,23,357.837341,5.598648
+7c1,Current Climate (7c1),OLR,W m⁻²,0,286.298767,3.369242
+7c1,Current Climate (7c1),OLR,W m⁻²,1,284.30661,3.639539
+7c1,Current Climate (7c1),OLR,W m⁻²,2,282.848694,3.203341
+7c1,Current Climate (7c1),OLR,W m⁻²,3,283.562103,2.575533
+7c1,Current Climate (7c1),OLR,W m⁻²,4,282.667053,3.676947
+7c1,Current Climate (7c1),OLR,W m⁻²,5,280.705902,5.148225
+7c1,Current Climate (7c1),OLR,W m⁻²,6,279.843597,5.816808
+7c1,Current Climate (7c1),OLR,W m⁻²,7,284.464783,5.331073
+7c1,Current Climate (7c1),OLR,W m⁻²,8,290.341644,4.715204
+7c1,Current Climate (7c1),OLR,W m⁻²,9,296.413177,4.612215
+7c1,Current Climate (7c1),OLR,W m⁻²,10,301.802856,5.523475
+7c1,Current Climate (7c1),OLR,W m⁻²,11,305.70282,7.367635
+7c1,Current Climate (7c1),OLR,W m⁻²,12,308.003479,9.310644
+7c1,Current Climate (7c1),OLR,W m⁻²,13,309.871552,9.530714
+7c1,Current Climate (7c1),OLR,W m⁻²,14,304.326111,16.216249
+7c1,Current Climate (7c1),OLR,W m⁻²,15,292.828674,15.960521
+7c1,Current Climate (7c1),OLR,W m⁻²,16,289.568817,8.975484
+7c1,Current Climate (7c1),OLR,W m⁻²,17,292.114838,9.463003
+7c1,Current Climate (7c1),OLR,W m⁻²,18,288.476318,15.201734
+7c1,Current Climate (7c1),OLR,W m⁻²,19,287.81076,13.102736
+7c1,Current Climate (7c1),OLR,W m⁻²,20,286.510315,8.524573
+7c1,Current Climate (7c1),OLR,W m⁻²,21,286.07251,8.173893
+7c1,Current Climate (7c1),OLR,W m⁻²,22,284.109222,6.975051
+7c1,Current Climate (7c1),OLR,W m⁻²,23,283.991486,5.55816
+7c1,Current Climate (7c1),U10,m s⁻¹,0,0.164508,0.820642
+7c1,Current Climate (7c1),U10,m s⁻¹,1,0.157145,0.820512
+7c1,Current Climate (7c1),U10,m s⁻¹,2,0.113411,0.784698
+7c1,Current Climate (7c1),U10,m s⁻¹,3,0.167249,0.757696
+7c1,Current Climate (7c1),U10,m s⁻¹,4,0.144371,0.76259
+7c1,Current Climate (7c1),U10,m s⁻¹,5,0.140344,0.76374
+7c1,Current Climate (7c1),U10,m s⁻¹,6,0.128292,0.756976
+7c1,Current Climate (7c1),U10,m s⁻¹,7,0.207257,0.768172
+7c1,Current Climate (7c1),U10,m s⁻¹,8,0.316452,0.799722
+7c1,Current Climate (7c1),U10,m s⁻¹,9,0.449924,0.886825
+7c1,Current Climate (7c1),U10,m s⁻¹,10,0.748987,1.038344
+7c1,Current Climate (7c1),U10,m s⁻¹,11,1.186297,1.214256
+7c1,Current Climate (7c1),U10,m s⁻¹,12,1.573539,1.403773
+7c1,Current Climate (7c1),U10,m s⁻¹,13,1.984719,1.521523
+7c1,Current Climate (7c1),U10,m s⁻¹,14,2.364908,1.61543
+7c1,Current Climate (7c1),U10,m s⁻¹,15,2.714811,1.689225
+7c1,Current Climate (7c1),U10,m s⁻¹,16,2.873549,1.662986
+7c1,Current Climate (7c1),U10,m s⁻¹,17,2.847523,1.572121
+7c1,Current Climate (7c1),U10,m s⁻¹,18,2.555343,1.53346
+7c1,Current Climate (7c1),U10,m s⁻¹,19,2.033609,1.435248
+7c1,Current Climate (7c1),U10,m s⁻¹,20,1.396672,1.258651
+7c1,Current Climate (7c1),U10,m s⁻¹,21,0.767528,1.124767
+7c1,Current Climate (7c1),U10,m s⁻¹,22,0.429227,0.952399
+7c1,Current Climate (7c1),U10,m s⁻¹,23,0.240584,0.832831
+7c1,Current Climate (7c1),V10,m s⁻¹,0,0.159721,0.819835
+7c1,Current Climate (7c1),V10,m s⁻¹,1,0.157922,0.825724
+7c1,Current Climate (7c1),V10,m s⁻¹,2,0.154145,0.775463
+7c1,Current Climate (7c1),V10,m s⁻¹,3,0.072625,0.761981
+7c1,Current Climate (7c1),V10,m s⁻¹,4,0.089635,0.802779
+7c1,Current Climate (7c1),V10,m s⁻¹,5,0.184835,0.823685
+7c1,Current Climate (7c1),V10,m s⁻¹,6,0.239851,0.844821
+7c1,Current Climate (7c1),V10,m s⁻¹,7,0.305481,0.817413
+7c1,Current Climate (7c1),V10,m s⁻¹,8,0.436657,0.885553
+7c1,Current Climate (7c1),V10,m s⁻¹,9,0.693779,0.984335
+7c1,Current Climate (7c1),V10,m s⁻¹,10,1.008136,1.038875
+7c1,Current Climate (7c1),V10,m s⁻¹,11,1.38259,1.124139
+7c1,Current Climate (7c1),V10,m s⁻¹,12,1.715065,1.26794
+7c1,Current Climate (7c1),V10,m s⁻¹,13,1.910887,1.416218
+7c1,Current Climate (7c1),V10,m s⁻¹,14,2.091912,1.574959
+7c1,Current Climate (7c1),V10,m s⁻¹,15,1.99138,1.685469
+7c1,Current Climate (7c1),V10,m s⁻¹,16,1.68781,1.803084
+7c1,Current Climate (7c1),V10,m s⁻¹,17,1.530558,1.701449
+7c1,Current Climate (7c1),V10,m s⁻¹,18,1.30166,1.576254
+7c1,Current Climate (7c1),V10,m s⁻¹,19,1.03816,1.432624
+7c1,Current Climate (7c1),V10,m s⁻¹,20,0.85459,1.225055
+7c1,Current Climate (7c1),V10,m s⁻¹,21,0.642556,0.998789
+7c1,Current Climate (7c1),V10,m s⁻¹,22,0.424979,0.880062
+7c1,Current Climate (7c1),V10,m s⁻¹,23,0.256153,0.786653
+7c1,Current Climate (7c1),PBLH,m,0,131.742477,46.685448
+7c1,Current Climate (7c1),PBLH,m,1,125.823837,46.232578
+7c1,Current Climate (7c1),PBLH,m,2,122.229523,46.334724
+7c1,Current Climate (7c1),PBLH,m,3,122.129166,46.914448
+7c1,Current Climate (7c1),PBLH,m,4,129.561722,50.156231
+7c1,Current Climate (7c1),PBLH,m,5,145.197113,55.186577
+7c1,Current Climate (7c1),PBLH,m,6,162.845642,61.616402
+7c1,Current Climate (7c1),PBLH,m,7,216.419861,62.298729
+7c1,Current Climate (7c1),PBLH,m,8,302.865265,61.071552
+7c1,Current Climate (7c1),PBLH,m,9,412.297821,77.831787
+7c1,Current Climate (7c1),PBLH,m,10,542.320312,134.774323
+7c1,Current Climate (7c1),PBLH,m,11,704.276001,268.987457
+7c1,Current Climate (7c1),PBLH,m,12,902.486328,425.274231
+7c1,Current Climate (7c1),PBLH,m,13,1095.241577,537.536804
+7c1,Current Climate (7c1),PBLH,m,14,1125.660645,596.084595
+7c1,Current Climate (7c1),PBLH,m,15,955.711365,562.748047
+7c1,Current Climate (7c1),PBLH,m,16,810.001465,488.305084
+7c1,Current Climate (7c1),PBLH,m,17,674.566345,406.170105
+7c1,Current Climate (7c1),PBLH,m,18,494.556244,275.033295
+7c1,Current Climate (7c1),PBLH,m,19,339.915985,166.150543
+7c1,Current Climate (7c1),PBLH,m,20,226.14505,98.277893
+7c1,Current Climate (7c1),PBLH,m,21,179.481079,71.465439
+7c1,Current Climate (7c1),PBLH,m,22,155.333084,59.110077
+7c1,Current Climate (7c1),PBLH,m,23,137.265549,49.959557
+7c1,Current Climate (7c1),VEGFRA,%,0,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,1,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,2,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,3,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,4,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,5,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,6,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,7,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,8,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,9,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,10,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,11,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,12,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,13,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,14,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,15,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,16,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,17,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,18,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,19,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,20,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,21,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,22,38.200645,18.944048
+7c1,Current Climate (7c1),VEGFRA,%,23,38.200645,18.944048
+7c1,Current Climate (7c1),ALBEDO,–,0,0.195601,0.043426
+7c1,Current Climate (7c1),ALBEDO,–,1,0.195601,0.043426
+7c1,Current Climate (7c1),ALBEDO,–,2,0.195601,0.043426
+7c1,Current Climate (7c1),ALBEDO,–,3,0.195601,0.043426
+7c1,Current Climate (7c1),ALBEDO,–,4,0.195601,0.043426
+7c1,Current Climate (7c1),ALBEDO,–,5,0.195601,0.043426
+7c1,Current Climate (7c1),ALBEDO,–,6,0.173334,0.028883
+7c1,Current Climate (7c1),ALBEDO,–,7,0.16684,0.030803
+7c1,Current Climate (7c1),ALBEDO,–,8,0.160088,0.032771
+7c1,Current Climate (7c1),ALBEDO,–,9,0.15574,0.033962
+7c1,Current Climate (7c1),ALBEDO,–,10,0.153561,0.034582
+7c1,Current Climate (7c1),ALBEDO,–,11,0.152339,0.034913
+7c1,Current Climate (7c1),ALBEDO,–,12,0.150976,0.035214
+7c1,Current Climate (7c1),ALBEDO,–,13,0.149629,0.035499
+7c1,Current Climate (7c1),ALBEDO,–,14,0.151107,0.035187
+7c1,Current Climate (7c1),ALBEDO,–,15,0.152465,0.034884
+7c1,Current Climate (7c1),ALBEDO,–,16,0.15369,0.034547
+7c1,Current Climate (7c1),ALBEDO,–,17,0.155991,0.033894
+7c1,Current Climate (7c1),ALBEDO,–,18,0.1606,0.032637
+7c1,Current Climate (7c1),ALBEDO,–,19,0.167536,0.030566
+7c1,Current Climate (7c1),ALBEDO,–,20,0.178352,0.035958
+7c1,Current Climate (7c1),ALBEDO,–,21,0.195601,0.043426
+7c1,Current Climate (7c1),ALBEDO,–,22,0.195601,0.043426
+7c1,Current Climate (7c1),ALBEDO,–,23,0.195601,0.043426
+7c1,Current Climate (7c1),EMISS,–,0,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,1,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,2,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,3,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,4,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,5,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,6,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,7,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,8,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,9,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,10,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,11,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,12,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,13,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,14,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,15,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,16,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,17,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,18,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,19,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,20,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,21,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,22,0.917833,0.00737
+7c1,Current Climate (7c1),EMISS,–,23,0.917833,0.00737
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,0,0.157215,0.081266
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,1,0.157057,0.081018
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,2,0.156904,0.080783
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,3,0.156765,0.08056
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,4,0.156632,0.080349
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,5,0.15651,0.080147
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,6,0.15639,0.079952
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,7,0.156228,0.079736
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,8,0.155897,0.07938
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,9,0.155378,0.07884
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,10,0.154666,0.078092
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,11,0.153755,0.077107
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,12,0.152653,0.075867
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,13,0.151412,0.07444
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,14,0.15014,0.072972
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,15,0.148949,0.071612
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,16,0.1479,0.070434
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,17,0.147001,0.069441
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,18,0.146274,0.068635
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,19,0.145739,0.068022
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,20,0.145409,0.067597
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,21,0.156617,0.082362
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,22,0.156451,0.08208
+7c1,Current Climate (7c1),SMOIS_L0,m³ m⁻³,23,0.156267,0.08177
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,0,0.192228,0.070627
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,1,0.19225,0.070665
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,2,0.19227,0.070698
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,3,0.19229,0.070727
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,4,0.192308,0.070753
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,5,0.192323,0.070776
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,6,0.192336,0.070796
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,7,0.192324,0.070816
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,8,0.192229,0.070842
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,9,0.192048,0.070881
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,10,0.191801,0.070947
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,11,0.191519,0.071058
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,12,0.191232,0.071226
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,13,0.190954,0.071439
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,14,0.190693,0.071664
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,15,0.190442,0.071865
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,16,0.190205,0.072031
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,17,0.189992,0.072165
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,18,0.189826,0.072273
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,19,0.189729,0.07236
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,20,0.189719,0.072431
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,21,0.190402,0.072326
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,22,0.19043,0.072379
+7c1,Current Climate (7c1),SMOIS_L1,m³ m⁻³,23,0.190456,0.072423
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,0,0.176441,0.031151
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,1,0.176447,0.031152
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,2,0.176451,0.031154
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,3,0.176456,0.031155
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,4,0.176462,0.031156
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,5,0.176468,0.031158
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,6,0.176473,0.031159
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,7,0.176463,0.031162
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,8,0.176403,0.031175
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,9,0.176288,0.0312
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,10,0.176129,0.031237
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,11,0.175937,0.031282
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,12,0.175726,0.031333
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,13,0.17551,0.031389
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,14,0.175298,0.031446
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,15,0.175098,0.031501
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,16,0.174919,0.031549
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,17,0.174764,0.03159
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,18,0.174644,0.031621
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,19,0.174568,0.031641
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,20,0.174551,0.031649
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,21,0.17456,0.031653
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,22,0.174569,0.031656
+7c1,Current Climate (7c1),SMOIS_L2,m³ m⁻³,23,0.174577,0.03166
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,0,0.186195,0.028078
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,1,0.186196,0.028078
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,2,0.186198,0.028079
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,3,0.186199,0.02808
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,4,0.186201,0.02808
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,5,0.186202,0.028081
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,6,0.186204,0.028081
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,7,0.186205,0.028082
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,8,0.186207,0.028083
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,9,0.186208,0.028083
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,10,0.18621,0.028084
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,11,0.186211,0.028085
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,12,0.186213,0.028085
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,13,0.186214,0.028086
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,14,0.186215,0.028087
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,15,0.186217,0.028087
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,16,0.186218,0.028088
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,17,0.18622,0.028088
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,18,0.186221,0.028089
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,19,0.186222,0.02809
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,20,0.186224,0.02809
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,21,0.186225,0.028091
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,22,0.186226,0.028092
+7c1,Current Climate (7c1),SMOIS_L3,m³ m⁻³,23,0.186228,0.028092
+7c1,Current Climate (7c1),WSPD,m s⁻¹,0,1.166639,0.654518
+7c1,Current Climate (7c1),WSPD,m s⁻¹,1,1.125517,0.668832
+7c1,Current Climate (7c1),WSPD,m s⁻¹,2,1.04608,0.647268
+7c1,Current Climate (7c1),WSPD,m s⁻¹,3,0.998415,0.621877
+7c1,Current Climate (7c1),WSPD,m s⁻¹,4,1.027724,0.650564
+7c1,Current Climate (7c1),WSPD,m s⁻¹,5,1.049925,0.657267
+7c1,Current Climate (7c1),WSPD,m s⁻¹,6,1.087331,0.633094
+7c1,Current Climate (7c1),WSPD,m s⁻¹,7,1.133829,0.596162
+7c1,Current Climate (7c1),WSPD,m s⁻¹,8,1.270959,0.597152
+7c1,Current Climate (7c1),WSPD,m s⁻¹,9,1.558531,0.650232
+7c1,Current Climate (7c1),WSPD,m s⁻¹,10,1.936492,0.698976
+7c1,Current Climate (7c1),WSPD,m s⁻¹,11,2.454643,0.778569
+7c1,Current Climate (7c1),WSPD,m s⁻¹,12,2.999396,0.900753
+7c1,Current Climate (7c1),WSPD,m s⁻¹,13,3.48286,0.927025
+7c1,Current Climate (7c1),WSPD,m s⁻¹,14,3.983711,0.94669
+7c1,Current Climate (7c1),WSPD,m s⁻¹,15,4.287449,0.951071
+7c1,Current Climate (7c1),WSPD,m s⁻¹,16,4.244814,0.982559
+7c1,Current Climate (7c1),WSPD,m s⁻¹,17,4.016106,0.955825
+7c1,Current Climate (7c1),WSPD,m s⁻¹,18,3.662295,0.97467
+7c1,Current Climate (7c1),WSPD,m s⁻¹,19,3.084183,0.923478
+7c1,Current Climate (7c1),WSPD,m s⁻¹,20,2.361697,0.850074
+7c1,Current Climate (7c1),WSPD,m s⁻¹,21,1.804534,0.754167
+7c1,Current Climate (7c1),WSPD,m s⁻¹,22,1.465378,0.660654
+7c1,Current Climate (7c1),WSPD,m s⁻¹,23,1.228887,0.611332
+7c1,Current Climate (7c1),CLDFRA,–,0,4.7e-05,0.001025
+7c1,Current Climate (7c1),CLDFRA,–,1,3.4e-05,0.00126
+7c1,Current Climate (7c1),CLDFRA,–,2,3e-05,0.00143
+7c1,Current Climate (7c1),CLDFRA,–,3,5.5e-05,0.001914
+7c1,Current Climate (7c1),CLDFRA,–,4,0.000217,0.004456
+7c1,Current Climate (7c1),CLDFRA,–,5,0.000263,0.004132
+7c1,Current Climate (7c1),CLDFRA,–,6,0.000566,0.005763
+7c1,Current Climate (7c1),CLDFRA,–,7,0.00112,0.007221
+7c1,Current Climate (7c1),CLDFRA,–,8,0.000553,0.004585
+7c1,Current Climate (7c1),CLDFRA,–,9,0.000188,0.002356
+7c1,Current Climate (7c1),CLDFRA,–,10,1e-05,0.000446
+7c1,Current Climate (7c1),CLDFRA,–,11,0.0,0.0
+7c1,Current Climate (7c1),CLDFRA,–,12,0.0,0.0
+7c1,Current Climate (7c1),CLDFRA,–,13,0.0,0.0
+7c1,Current Climate (7c1),CLDFRA,–,14,0.0,0.0
+7c1,Current Climate (7c1),CLDFRA,–,15,1e-06,0.000169
+7c1,Current Climate (7c1),CLDFRA,–,16,1e-06,0.000169
+7c1,Current Climate (7c1),CLDFRA,–,17,1.6e-05,0.000943
+7c1,Current Climate (7c1),CLDFRA,–,18,1.3e-05,0.000783
+7c1,Current Climate (7c1),CLDFRA,–,19,2.3e-05,0.000968
+7c1,Current Climate (7c1),CLDFRA,–,20,2.4e-05,0.000695
+7c1,Current Climate (7c1),CLDFRA,–,21,3e-06,0.000238
+7c1,Current Climate (7c1),CLDFRA,–,22,1e-06,0.000169
+7c1,Current Climate (7c1),CLDFRA,–,23,4e-06,0.000407
+7c1,Current Climate (7c1),SWUPT,W m⁻²,0,0.0,0.0
+7c1,Current Climate (7c1),SWUPT,W m⁻²,1,0.0,0.0
+7c1,Current Climate (7c1),SWUPT,W m⁻²,2,0.0,0.0
+7c1,Current Climate (7c1),SWUPT,W m⁻²,3,0.0,0.0
+7c1,Current Climate (7c1),SWUPT,W m⁻²,4,0.0,0.0
+7c1,Current Climate (7c1),SWUPT,W m⁻²,5,0.0,0.0
+7c1,Current Climate (7c1),SWUPT,W m⁻²,6,11.197559,1.57592
+7c1,Current Climate (7c1),SWUPT,W m⁻²,7,66.178719,12.272974
+7c1,Current Climate (7c1),SWUPT,W m⁻²,8,103.482132,21.87969
+7c1,Current Climate (7c1),SWUPT,W m⁻²,9,132.868286,28.831379
+7c1,Current Climate (7c1),SWUPT,W m⁻²,10,157.347931,33.968994
+7c1,Current Climate (7c1),SWUPT,W m⁻²,11,178.371307,43.835079
+7c1,Current Climate (7c1),SWUPT,W m⁻²,12,187.093521,44.892265
+7c1,Current Climate (7c1),SWUPT,W m⁻²,13,185.976364,39.319538
+7c1,Current Climate (7c1),SWUPT,W m⁻²,14,201.968353,69.520706
+7c1,Current Climate (7c1),SWUPT,W m⁻²,15,219.507263,71.888565
+7c1,Current Climate (7c1),SWUPT,W m⁻²,16,190.430923,44.921104
+7c1,Current Climate (7c1),SWUPT,W m⁻²,17,144.210022,27.105152
+7c1,Current Climate (7c1),SWUPT,W m⁻²,18,110.895233,27.616293
+7c1,Current Climate (7c1),SWUPT,W m⁻²,19,66.064438,13.060629
+7c1,Current Climate (7c1),SWUPT,W m⁻²,20,4.143764,1.097813
+7c1,Current Climate (7c1),SWUPT,W m⁻²,21,0.0,0.0
+7c1,Current Climate (7c1),SWUPT,W m⁻²,22,0.0,0.0
+7c1,Current Climate (7c1),SWUPT,W m⁻²,23,0.0,0.0
+7c,Future Climate (7c),T2,°C,0,296.113556,1.400551
+7c,Future Climate (7c),T2,°C,1,295.79599,1.30651
+7c,Future Climate (7c),T2,°C,2,295.477692,1.238932
+7c,Future Climate (7c),T2,°C,3,295.24762,1.216291
+7c,Future Climate (7c),T2,°C,4,295.179077,1.217704
+7c,Future Climate (7c),T2,°C,5,295.274139,1.214938
+7c,Future Climate (7c),T2,°C,6,295.509857,1.182116
+7c,Future Climate (7c),T2,°C,7,296.365967,0.965924
+7c,Future Climate (7c),T2,°C,8,297.899261,0.951244
+7c,Future Climate (7c),T2,°C,9,299.993073,1.174483
+7c,Future Climate (7c),T2,°C,10,301.892731,1.551521
+7c,Future Climate (7c),T2,°C,11,303.454163,1.974387
+7c,Future Climate (7c),T2,°C,12,304.545593,2.373517
+7c,Future Climate (7c),T2,°C,13,305.178986,2.710574
+7c,Future Climate (7c),T2,°C,14,305.408813,2.903571
+7c,Future Climate (7c),T2,°C,15,305.371887,3.007225
+7c,Future Climate (7c),T2,°C,16,305.156525,2.991692
+7c,Future Climate (7c),T2,°C,17,304.646179,2.937841
+7c,Future Climate (7c),T2,°C,18,303.577789,2.875427
+7c,Future Climate (7c),T2,°C,19,302.002991,2.667852
+7c,Future Climate (7c),T2,°C,20,300.056458,2.376713
+7c,Future Climate (7c),T2,°C,21,298.604736,2.045107
+7c,Future Climate (7c),T2,°C,22,297.574371,1.785125
+7c,Future Climate (7c),T2,°C,23,296.911743,1.570486
+7c,Future Climate (7c),TSK,°C,0,293.106659,1.586466
+7c,Future Climate (7c),TSK,°C,1,292.584595,1.574929
+7c,Future Climate (7c),TSK,°C,2,292.137268,1.581353
+7c,Future Climate (7c),TSK,°C,3,291.800354,1.606915
+7c,Future Climate (7c),TSK,°C,4,291.58548,1.64672
+7c,Future Climate (7c),TSK,°C,5,291.457214,1.679347
+7c,Future Climate (7c),TSK,°C,6,291.659882,1.620668
+7c,Future Climate (7c),TSK,°C,7,296.157074,1.215225
+7c,Future Climate (7c),TSK,°C,8,301.020813,1.279855
+7c,Future Climate (7c),TSK,°C,9,306.009644,1.482656
+7c,Future Climate (7c),TSK,°C,10,310.173004,1.842981
+7c,Future Climate (7c),TSK,°C,11,313.151978,2.259134
+7c,Future Climate (7c),TSK,°C,12,315.041351,2.63353
+7c,Future Climate (7c),TSK,°C,13,315.771942,2.89972
+7c,Future Climate (7c),TSK,°C,14,315.503845,2.992587
+7c,Future Climate (7c),TSK,°C,15,314.49585,3.000943
+7c,Future Climate (7c),TSK,°C,16,312.812134,2.973942
+7c,Future Climate (7c),TSK,°C,17,310.289276,2.7796
+7c,Future Climate (7c),TSK,°C,18,306.974457,2.581857
+7c,Future Climate (7c),TSK,°C,19,303.079071,2.259162
+7c,Future Climate (7c),TSK,°C,20,298.334564,2.215817
+7c,Future Climate (7c),TSK,°C,21,296.242432,1.915303
+7c,Future Climate (7c),TSK,°C,22,294.893433,1.732875
+7c,Future Climate (7c),TSK,°C,23,294.033844,1.614298
+7c,Future Climate (7c),HFX,W m⁻²,0,-0.695877,15.041554
+7c,Future Climate (7c),HFX,W m⁻²,1,-1.55212,15.85111
+7c,Future Climate (7c),HFX,W m⁻²,2,-2.248738,16.078953
+7c,Future Climate (7c),HFX,W m⁻²,3,-2.174457,16.686535
+7c,Future Climate (7c),HFX,W m⁻²,4,1.106778,19.863512
+7c,Future Climate (7c),HFX,W m⁻²,5,8.193183,26.708908
+7c,Future Climate (7c),HFX,W m⁻²,6,15.485069,33.836468
+7c,Future Climate (7c),HFX,W m⁻²,7,44.985683,40.932842
+7c,Future Climate (7c),HFX,W m⁻²,8,110.370834,44.686375
+7c,Future Climate (7c),HFX,W m⁻²,9,199.259033,51.356342
+7c,Future Climate (7c),HFX,W m⁻²,10,295.883301,62.527924
+7c,Future Climate (7c),HFX,W m⁻²,11,382.624908,72.409584
+7c,Future Climate (7c),HFX,W m⁻²,12,454.37265,82.22477
+7c,Future Climate (7c),HFX,W m⁻²,13,495.034363,86.890335
+7c,Future Climate (7c),HFX,W m⁻²,14,491.328278,89.292282
+7c,Future Climate (7c),HFX,W m⁻²,15,449.904083,88.85881
+7c,Future Climate (7c),HFX,W m⁻²,16,368.995575,83.226486
+7c,Future Climate (7c),HFX,W m⁻²,17,259.884705,69.629494
+7c,Future Climate (7c),HFX,W m⁻²,18,146.736343,51.502235
+7c,Future Climate (7c),HFX,W m⁻²,19,58.262722,37.058308
+7c,Future Climate (7c),HFX,W m⁻²,20,10.886932,27.579636
+7c,Future Climate (7c),HFX,W m⁻²,21,5.516101,22.406305
+7c,Future Climate (7c),HFX,W m⁻²,22,1.956853,18.022411
+7c,Future Climate (7c),HFX,W m⁻²,23,-0.228653,15.750132
+7c,Future Climate (7c),LH,W m⁻²,0,0.347893,2.001074
+7c,Future Climate (7c),LH,W m⁻²,1,0.235065,2.060901
+7c,Future Climate (7c),LH,W m⁻²,2,0.13707,2.137131
+7c,Future Climate (7c),LH,W m⁻²,3,0.040647,2.143299
+7c,Future Climate (7c),LH,W m⁻²,4,-0.061176,2.158161
+7c,Future Climate (7c),LH,W m⁻²,5,-0.144814,2.139616
+7c,Future Climate (7c),LH,W m⁻²,6,0.454756,2.171941
+7c,Future Climate (7c),LH,W m⁻²,7,15.139871,11.168825
+7c,Future Climate (7c),LH,W m⁻²,8,35.189766,23.120718
+7c,Future Climate (7c),LH,W m⁻²,9,52.92025,34.789284
+7c,Future Climate (7c),LH,W m⁻²,10,67.740677,45.26181
+7c,Future Climate (7c),LH,W m⁻²,11,78.495857,53.178528
+7c,Future Climate (7c),LH,W m⁻²,12,84.668594,57.944275
+7c,Future Climate (7c),LH,W m⁻²,13,86.593254,59.569061
+7c,Future Climate (7c),LH,W m⁻²,14,84.696823,58.246319
+7c,Future Climate (7c),LH,W m⁻²,15,79.237915,54.413452
+7c,Future Climate (7c),LH,W m⁻²,16,70.169998,47.963108
+7c,Future Climate (7c),LH,W m⁻²,17,57.288364,38.618717
+7c,Future Climate (7c),LH,W m⁻²,18,41.034351,26.677921
+7c,Future Climate (7c),LH,W m⁻²,19,21.836773,13.465466
+7c,Future Climate (7c),LH,W m⁻²,20,1.939162,2.320465
+7c,Future Climate (7c),LH,W m⁻²,21,1.058046,2.118611
+7c,Future Climate (7c),LH,W m⁻²,22,0.78342,2.024112
+7c,Future Climate (7c),LH,W m⁻²,23,0.598221,1.925479
+7c,Future Climate (7c),GRDFLX,W m⁻²,0,48.096909,12.973513
+7c,Future Climate (7c),GRDFLX,W m⁻²,1,45.615692,13.76918
+7c,Future Climate (7c),GRDFLX,W m⁻²,2,43.794033,13.66625
+7c,Future Climate (7c),GRDFLX,W m⁻²,3,42.314926,13.860774
+7c,Future Climate (7c),GRDFLX,W m⁻²,4,40.68486,14.227536
+7c,Future Climate (7c),GRDFLX,W m⁻²,5,38.142223,13.916214
+7c,Future Climate (7c),GRDFLX,W m⁻²,6,28.404243,12.537687
+7c,Future Climate (7c),GRDFLX,W m⁻²,7,-59.53661,19.614714
+7c,Future Climate (7c),GRDFLX,W m⁻²,8,-130.561768,37.915455
+7c,Future Climate (7c),GRDFLX,W m⁻²,9,-176.38829,50.837902
+7c,Future Climate (7c),GRDFLX,W m⁻²,10,-201.528564,59.698956
+7c,Future Climate (7c),GRDFLX,W m⁻²,11,-208.356339,65.025398
+7c,Future Climate (7c),GRDFLX,W m⁻²,12,-200.34111,65.366051
+7c,Future Climate (7c),GRDFLX,W m⁻²,13,-181.918182,62.097084
+7c,Future Climate (7c),GRDFLX,W m⁻²,14,-164.188812,58.598316
+7c,Future Climate (7c),GRDFLX,W m⁻²,15,-139.916946,53.367432
+7c,Future Climate (7c),GRDFLX,W m⁻²,16,-111.15451,46.891376
+7c,Future Climate (7c),GRDFLX,W m⁻²,17,-74.334076,37.694706
+7c,Future Climate (7c),GRDFLX,W m⁻²,18,-32.099476,28.939426
+7c,Future Climate (7c),GRDFLX,W m⁻²,19,14.218959,19.754965
+7c,Future Climate (7c),GRDFLX,W m⁻²,20,62.131771,18.168207
+7c,Future Climate (7c),GRDFLX,W m⁻²,21,55.794094,14.978079
+7c,Future Climate (7c),GRDFLX,W m⁻²,22,51.969589,13.245428
+7c,Future Climate (7c),GRDFLX,W m⁻²,23,49.482361,12.853178
+7c,Future Climate (7c),SWDNB,W m⁻²,0,0.0,0.0
+7c,Future Climate (7c),SWDNB,W m⁻²,1,0.0,0.0
+7c,Future Climate (7c),SWDNB,W m⁻²,2,0.0,0.0
+7c,Future Climate (7c),SWDNB,W m⁻²,3,0.0,0.0
+7c,Future Climate (7c),SWDNB,W m⁻²,4,0.0,0.0
+7c,Future Climate (7c),SWDNB,W m⁻²,5,0.0,0.0
+7c,Future Climate (7c),SWDNB,W m⁻²,6,11.961821,1.758596
+7c,Future Climate (7c),SWDNB,W m⁻²,7,186.541428,8.047222
+7c,Future Climate (7c),SWDNB,W m⁻²,8,397.58551,11.153358
+7c,Future Climate (7c),SWDNB,W m⁻²,9,603.330261,9.665468
+7c,Future Climate (7c),SWDNB,W m⁻²,10,783.437012,6.617889
+7c,Future Climate (7c),SWDNB,W m⁻²,11,921.829468,4.224345
+7c,Future Climate (7c),SWDNB,W m⁻²,12,1006.861572,4.37183
+7c,Future Climate (7c),SWDNB,W m⁻²,13,1033.571899,8.981845
+7c,Future Climate (7c),SWDNB,W m⁻²,14,999.960754,11.660315
+7c,Future Climate (7c),SWDNB,W m⁻²,15,907.266907,11.027555
+7c,Future Climate (7c),SWDNB,W m⁻²,16,759.248413,21.295017
+7c,Future Climate (7c),SWDNB,W m⁻²,17,567.159912,21.067099
+7c,Future Climate (7c),SWDNB,W m⁻²,18,359.293182,15.367986
+7c,Future Climate (7c),SWDNB,W m⁻²,19,163.070038,7.204782
+7c,Future Climate (7c),SWDNB,W m⁻²,20,3.935947,1.266169
+7c,Future Climate (7c),SWDNB,W m⁻²,21,0.0,0.0
+7c,Future Climate (7c),SWDNB,W m⁻²,22,0.0,0.0
+7c,Future Climate (7c),SWDNB,W m⁻²,23,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,0,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,1,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,2,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,3,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,4,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,5,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,6,2.111948,0.541996
+7c,Future Climate (7c),SWUPB,W m⁻²,7,31.297672,6.12526
+7c,Future Climate (7c),SWUPB,W m⁻²,8,63.95005,13.487366
+7c,Future Climate (7c),SWUPB,W m⁻²,9,94.228035,21.052929
+7c,Future Climate (7c),SWUPB,W m⁻²,10,120.497879,27.625845
+7c,Future Climate (7c),SWUPB,W m⁻²,11,140.62677,32.737869
+7c,Future Climate (7c),SWUPB,W m⁻²,12,152.23671,36.04752
+7c,Future Climate (7c),SWUPB,W m⁻²,13,154.707596,37.315037
+7c,Future Climate (7c),SWUPB,W m⁻²,14,151.052078,35.844128
+7c,Future Climate (7c),SWUPB,W m⁻²,15,138.301208,32.26757
+7c,Future Climate (7c),SWUPB,W m⁻²,16,116.656555,27.659409
+7c,Future Climate (7c),SWUPB,W m⁻²,17,88.360115,20.52734
+7c,Future Climate (7c),SWUPB,W m⁻²,18,57.547226,12.573799
+7c,Future Climate (7c),SWUPB,W m⁻²,19,27.205378,5.274236
+7c,Future Climate (7c),SWUPB,W m⁻²,20,0.678125,0.236146
+7c,Future Climate (7c),SWUPB,W m⁻²,21,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,22,0.0,0.0
+7c,Future Climate (7c),SWUPB,W m⁻²,23,0.0,0.0
+7c,Future Climate (7c),LWDNB,W m⁻²,0,347.799286,5.886103
+7c,Future Climate (7c),LWDNB,W m⁻²,1,346.740112,6.200105
+7c,Future Climate (7c),LWDNB,W m⁻²,2,345.854736,6.520622
+7c,Future Climate (7c),LWDNB,W m⁻²,3,345.102692,6.856537
+7c,Future Climate (7c),LWDNB,W m⁻²,4,344.76059,7.323911
+7c,Future Climate (7c),LWDNB,W m⁻²,5,345.246399,7.711759
+7c,Future Climate (7c),LWDNB,W m⁻²,6,345.80191,7.351323
+7c,Future Climate (7c),LWDNB,W m⁻²,7,347.763153,7.019052
+7c,Future Climate (7c),LWDNB,W m⁻²,8,351.928314,5.912103
+7c,Future Climate (7c),LWDNB,W m⁻²,9,358.52655,5.799927
+7c,Future Climate (7c),LWDNB,W m⁻²,10,365.260803,5.981059
+7c,Future Climate (7c),LWDNB,W m⁻²,11,371.03653,7.051356
+7c,Future Climate (7c),LWDNB,W m⁻²,12,375.176025,8.47278
+7c,Future Climate (7c),LWDNB,W m⁻²,13,377.646423,10.313373
+7c,Future Climate (7c),LWDNB,W m⁻²,14,378.346954,11.484545
+7c,Future Climate (7c),LWDNB,W m⁻²,15,377.974426,11.972531
+7c,Future Climate (7c),LWDNB,W m⁻²,16,377.225189,12.457197
+7c,Future Climate (7c),LWDNB,W m⁻²,17,376.795441,12.470051
+7c,Future Climate (7c),LWDNB,W m⁻²,18,374.351837,11.389284
+7c,Future Climate (7c),LWDNB,W m⁻²,19,368.682617,10.390919
+7c,Future Climate (7c),LWDNB,W m⁻²,20,361.729919,8.951719
+7c,Future Climate (7c),LWDNB,W m⁻²,21,356.933167,7.3496
+7c,Future Climate (7c),LWDNB,W m⁻²,22,353.533997,6.237147
+7c,Future Climate (7c),LWDNB,W m⁻²,23,351.373962,5.434213
+7c,Future Climate (7c),LWUPB,W m⁻²,0,412.907166,8.491388
+7c,Future Climate (7c),LWUPB,W m⁻²,1,410.286621,8.379342
+7c,Future Climate (7c),LWUPB,W m⁻²,2,408.298859,8.391168
+7c,Future Climate (7c),LWUPB,W m⁻²,3,406.631958,8.49137
+7c,Future Climate (7c),LWUPB,W m⁻²,4,405.345795,8.704467
+7c,Future Climate (7c),LWUPB,W m⁻²,5,404.572784,8.900195
+7c,Future Climate (7c),LWUPB,W m⁻²,6,404.44873,8.970129
+7c,Future Climate (7c),LWUPB,W m⁻²,7,427.506256,6.709047
+7c,Future Climate (7c),LWUPB,W m⁻²,8,455.198578,7.434682
+7c,Future Climate (7c),LWUPB,W m⁻²,9,484.639587,8.864558
+7c,Future Climate (7c),LWUPB,W m⁻²,10,511.095886,11.518509
+7c,Future Climate (7c),LWUPB,W m⁻²,11,531.063721,14.58311
+7c,Future Climate (7c),LWUPB,W m⁻²,12,543.73175,17.372152
+7c,Future Climate (7c),LWUPB,W m⁻²,13,549.254944,19.399288
+7c,Future Climate (7c),LWUPB,W m⁻²,14,548.008667,20.090368
+7c,Future Climate (7c),LWUPB,W m⁻²,15,541.766907,20.025192
+7c,Future Climate (7c),LWUPB,W m⁻²,16,531.187378,19.58073
+7c,Future Climate (7c),LWUPB,W m⁻²,17,515.503662,17.949276
+7c,Future Climate (7c),LWUPB,W m⁻²,18,495.065125,16.234386
+7c,Future Climate (7c),LWUPB,W m⁻²,19,471.916016,13.80633
+7c,Future Climate (7c),LWUPB,W m⁻²,20,444.464172,12.457104
+7c,Future Climate (7c),LWUPB,W m⁻²,21,431.049866,10.726541
+7c,Future Climate (7c),LWUPB,W m⁻²,22,423.624573,9.526606
+7c,Future Climate (7c),LWUPB,W m⁻²,23,418.429382,8.749804
+7c,Future Climate (7c),GLW,W m⁻²,0,347.799286,5.886103
+7c,Future Climate (7c),GLW,W m⁻²,1,346.740112,6.200105
+7c,Future Climate (7c),GLW,W m⁻²,2,345.854736,6.520622
+7c,Future Climate (7c),GLW,W m⁻²,3,345.102692,6.856537
+7c,Future Climate (7c),GLW,W m⁻²,4,344.76059,7.323911
+7c,Future Climate (7c),GLW,W m⁻²,5,345.246399,7.711759
+7c,Future Climate (7c),GLW,W m⁻²,6,345.80191,7.351323
+7c,Future Climate (7c),GLW,W m⁻²,7,347.763153,7.019052
+7c,Future Climate (7c),GLW,W m⁻²,8,351.928314,5.912103
+7c,Future Climate (7c),GLW,W m⁻²,9,358.52655,5.799927
+7c,Future Climate (7c),GLW,W m⁻²,10,365.260803,5.981059
+7c,Future Climate (7c),GLW,W m⁻²,11,371.03653,7.051356
+7c,Future Climate (7c),GLW,W m⁻²,12,375.176025,8.47278
+7c,Future Climate (7c),GLW,W m⁻²,13,377.646423,10.313373
+7c,Future Climate (7c),GLW,W m⁻²,14,378.346954,11.484545
+7c,Future Climate (7c),GLW,W m⁻²,15,377.974426,11.972531
+7c,Future Climate (7c),GLW,W m⁻²,16,377.225189,12.457197
+7c,Future Climate (7c),GLW,W m⁻²,17,376.795441,12.470051
+7c,Future Climate (7c),GLW,W m⁻²,18,374.351837,11.389284
+7c,Future Climate (7c),GLW,W m⁻²,19,368.682617,10.390919
+7c,Future Climate (7c),GLW,W m⁻²,20,361.729919,8.951719
+7c,Future Climate (7c),GLW,W m⁻²,21,356.933167,7.3496
+7c,Future Climate (7c),GLW,W m⁻²,22,353.533997,6.237147
+7c,Future Climate (7c),GLW,W m⁻²,23,351.373962,5.434213
+7c,Future Climate (7c),OLR,W m⁻²,0,283.213745,2.582565
+7c,Future Climate (7c),OLR,W m⁻²,1,281.824188,4.18819
+7c,Future Climate (7c),OLR,W m⁻²,2,280.395782,3.916237
+7c,Future Climate (7c),OLR,W m⁻²,3,279.922699,3.080304
+7c,Future Climate (7c),OLR,W m⁻²,4,279.421478,3.745969
+7c,Future Climate (7c),OLR,W m⁻²,5,279.951904,2.946554
+7c,Future Climate (7c),OLR,W m⁻²,6,279.938049,2.362539
+7c,Future Climate (7c),OLR,W m⁻²,7,284.899506,2.365514
+7c,Future Climate (7c),OLR,W m⁻²,8,291.305756,2.501355
+7c,Future Climate (7c),OLR,W m⁻²,9,298.243042,2.399672
+7c,Future Climate (7c),OLR,W m⁻²,10,304.942627,2.947961
+7c,Future Climate (7c),OLR,W m⁻²,11,310.189392,3.600006
+7c,Future Climate (7c),OLR,W m⁻²,12,313.61142,4.334505
+7c,Future Climate (7c),OLR,W m⁻²,13,314.968842,5.773762
+7c,Future Climate (7c),OLR,W m⁻²,14,315.202301,5.699043
+7c,Future Climate (7c),OLR,W m⁻²,15,313.662231,6.806693
+7c,Future Climate (7c),OLR,W m⁻²,16,308.458496,11.268299
+7c,Future Climate (7c),OLR,W m⁻²,17,295.378601,14.305922
+7c,Future Climate (7c),OLR,W m⁻²,18,286.237183,12.598377
+7c,Future Climate (7c),OLR,W m⁻²,19,286.643311,9.395707
+7c,Future Climate (7c),OLR,W m⁻²,20,285.861938,5.951186
+7c,Future Climate (7c),OLR,W m⁻²,21,283.495636,4.736167
+7c,Future Climate (7c),OLR,W m⁻²,22,283.90799,2.884008
+7c,Future Climate (7c),OLR,W m⁻²,23,282.699524,2.557888
+7c,Future Climate (7c),U10,m s⁻¹,0,0.208485,0.844744
+7c,Future Climate (7c),U10,m s⁻¹,1,0.17163,0.847983
+7c,Future Climate (7c),U10,m s⁻¹,2,0.115686,0.835567
+7c,Future Climate (7c),U10,m s⁻¹,3,0.008811,0.824262
+7c,Future Climate (7c),U10,m s⁻¹,4,0.000237,0.813786
+7c,Future Climate (7c),U10,m s⁻¹,5,0.027088,0.788565
+7c,Future Climate (7c),U10,m s⁻¹,6,-0.015086,0.785249
+7c,Future Climate (7c),U10,m s⁻¹,7,-0.039311,0.828249
+7c,Future Climate (7c),U10,m s⁻¹,8,0.004963,0.888297
+7c,Future Climate (7c),U10,m s⁻¹,9,0.194361,0.995016
+7c,Future Climate (7c),U10,m s⁻¹,10,0.539707,1.13276
+7c,Future Climate (7c),U10,m s⁻¹,11,0.922869,1.371241
+7c,Future Climate (7c),U10,m s⁻¹,12,1.504843,1.542601
+7c,Future Climate (7c),U10,m s⁻¹,13,2.129322,1.5782
+7c,Future Climate (7c),U10,m s⁻¹,14,2.628135,1.591432
+7c,Future Climate (7c),U10,m s⁻¹,15,2.968985,1.558805
+7c,Future Climate (7c),U10,m s⁻¹,16,2.98833,1.560858
+7c,Future Climate (7c),U10,m s⁻¹,17,2.867106,1.517686
+7c,Future Climate (7c),U10,m s⁻¹,18,2.527916,1.416675
+7c,Future Climate (7c),U10,m s⁻¹,19,2.122167,1.342747
+7c,Future Climate (7c),U10,m s⁻¹,20,1.529544,1.260518
+7c,Future Climate (7c),U10,m s⁻¹,21,0.868606,1.158005
+7c,Future Climate (7c),U10,m s⁻¹,22,0.511441,1.064899
+7c,Future Climate (7c),U10,m s⁻¹,23,0.242109,0.956452
+7c,Future Climate (7c),V10,m s⁻¹,0,0.158719,0.834486
+7c,Future Climate (7c),V10,m s⁻¹,1,0.135847,0.841008
+7c,Future Climate (7c),V10,m s⁻¹,2,0.090565,0.834356
+7c,Future Climate (7c),V10,m s⁻¹,3,-0.003361,0.791952
+7c,Future Climate (7c),V10,m s⁻¹,4,-0.007294,0.822661
+7c,Future Climate (7c),V10,m s⁻¹,5,-0.011588,0.826791
+7c,Future Climate (7c),V10,m s⁻¹,6,0.049431,0.823968
+7c,Future Climate (7c),V10,m s⁻¹,7,0.225115,0.839468
+7c,Future Climate (7c),V10,m s⁻¹,8,0.445189,0.901397
+7c,Future Climate (7c),V10,m s⁻¹,9,0.786754,0.963474
+7c,Future Climate (7c),V10,m s⁻¹,10,1.240487,1.008118
+7c,Future Climate (7c),V10,m s⁻¹,11,1.673271,1.145209
+7c,Future Climate (7c),V10,m s⁻¹,12,1.96172,1.329938
+7c,Future Climate (7c),V10,m s⁻¹,13,2.117881,1.475597
+7c,Future Climate (7c),V10,m s⁻¹,14,2.020221,1.593674
+7c,Future Climate (7c),V10,m s⁻¹,15,1.692813,1.721412
+7c,Future Climate (7c),V10,m s⁻¹,16,1.353343,1.758721
+7c,Future Climate (7c),V10,m s⁻¹,17,1.085821,1.756327
+7c,Future Climate (7c),V10,m s⁻¹,18,0.989041,1.606928
+7c,Future Climate (7c),V10,m s⁻¹,19,0.910906,1.405524
+7c,Future Climate (7c),V10,m s⁻¹,20,0.804128,1.180303
+7c,Future Climate (7c),V10,m s⁻¹,21,0.625812,1.033379
+7c,Future Climate (7c),V10,m s⁻¹,22,0.497686,0.941989
+7c,Future Climate (7c),V10,m s⁻¹,23,0.307353,0.873951
+7c,Future Climate (7c),PBLH,m,0,131.450333,45.738228
+7c,Future Climate (7c),PBLH,m,1,127.719604,44.903046
+7c,Future Climate (7c),PBLH,m,2,128.483704,46.193909
+7c,Future Climate (7c),PBLH,m,3,129.210449,46.475483
+7c,Future Climate (7c),PBLH,m,4,131.906418,48.143417
+7c,Future Climate (7c),PBLH,m,5,142.209366,51.289532
+7c,Future Climate (7c),PBLH,m,6,155.973846,56.537254
+7c,Future Climate (7c),PBLH,m,7,206.689362,60.055
+7c,Future Climate (7c),PBLH,m,8,301.150238,65.846931
+7c,Future Climate (7c),PBLH,m,9,435.354706,105.343422
+7c,Future Climate (7c),PBLH,m,10,675.878357,243.448639
+7c,Future Climate (7c),PBLH,m,11,955.891418,385.23642
+7c,Future Climate (7c),PBLH,m,12,1124.928101,526.411255
+7c,Future Climate (7c),PBLH,m,13,1190.736206,599.574829
+7c,Future Climate (7c),PBLH,m,14,1160.984619,629.85968
+7c,Future Climate (7c),PBLH,m,15,1074.470337,626.859192
+7c,Future Climate (7c),PBLH,m,16,949.323242,581.548706
+7c,Future Climate (7c),PBLH,m,17,790.834778,504.317932
+7c,Future Climate (7c),PBLH,m,18,579.613831,383.724548
+7c,Future Climate (7c),PBLH,m,19,348.127472,211.804688
+7c,Future Climate (7c),PBLH,m,20,200.806274,91.684464
+7c,Future Climate (7c),PBLH,m,21,161.062973,64.74839
+7c,Future Climate (7c),PBLH,m,22,144.768799,53.534523
+7c,Future Climate (7c),PBLH,m,23,133.369751,47.40324
+7c,Future Climate (7c),VEGFRA,%,0,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,1,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,2,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,3,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,4,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,5,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,6,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,7,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,8,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,9,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,10,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,11,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,12,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,13,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,14,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,15,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,16,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,17,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,18,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,19,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,20,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,21,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,22,38.200645,18.944048
+7c,Future Climate (7c),VEGFRA,%,23,38.200645,18.944048
+7c,Future Climate (7c),ALBEDO,–,0,0.195601,0.043426
+7c,Future Climate (7c),ALBEDO,–,1,0.195601,0.043426
+7c,Future Climate (7c),ALBEDO,–,2,0.195601,0.043426
+7c,Future Climate (7c),ALBEDO,–,3,0.195601,0.043426
+7c,Future Climate (7c),ALBEDO,–,4,0.195601,0.043426
+7c,Future Climate (7c),ALBEDO,–,5,0.195601,0.043426
+7c,Future Climate (7c),ALBEDO,–,6,0.173334,0.028883
+7c,Future Climate (7c),ALBEDO,–,7,0.166907,0.030778
+7c,Future Climate (7c),ALBEDO,–,8,0.160094,0.032769
+7c,Future Climate (7c),ALBEDO,–,9,0.155745,0.033961
+7c,Future Climate (7c),ALBEDO,–,10,0.153561,0.034582
+7c,Future Climate (7c),ALBEDO,–,11,0.152326,0.034916
+7c,Future Climate (7c),ALBEDO,–,12,0.150962,0.035217
+7c,Future Climate (7c),ALBEDO,–,13,0.14966,0.035493
+7c,Future Climate (7c),ALBEDO,–,14,0.151119,0.035184
+7c,Future Climate (7c),ALBEDO,–,15,0.152485,0.034878
+7c,Future Climate (7c),ALBEDO,–,16,0.153713,0.034541
+7c,Future Climate (7c),ALBEDO,–,17,0.156085,0.033869
+7c,Future Climate (7c),ALBEDO,–,18,0.160793,0.032585
+7c,Future Climate (7c),ALBEDO,–,19,0.167613,0.03054
+7c,Future Climate (7c),ALBEDO,–,20,0.178231,0.038744
+7c,Future Climate (7c),ALBEDO,–,21,0.195601,0.043426
+7c,Future Climate (7c),ALBEDO,–,22,0.195601,0.043426
+7c,Future Climate (7c),ALBEDO,–,23,0.195601,0.043426
+7c,Future Climate (7c),EMISS,–,0,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,1,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,2,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,3,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,4,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,5,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,6,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,7,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,8,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,9,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,10,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,11,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,12,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,13,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,14,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,15,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,16,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,17,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,18,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,19,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,20,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,21,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,22,0.917833,0.00737
+7c,Future Climate (7c),EMISS,–,23,0.917833,0.00737
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,0,0.157105,0.081364
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,1,0.156951,0.081117
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,2,0.156798,0.080883
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,3,0.15666,0.08066
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,4,0.156527,0.080448
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,5,0.156404,0.080245
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,6,0.156285,0.080051
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,7,0.156127,0.079837
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,8,0.155802,0.079486
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,9,0.155278,0.078937
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,10,0.154553,0.07817
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,11,0.153616,0.077152
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,12,0.152481,0.075873
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,13,0.151216,0.074412
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,14,0.149921,0.07292
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,15,0.148703,0.071534
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,16,0.147619,0.070325
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,17,0.146703,0.069317
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,18,0.145974,0.068513
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,19,0.145442,0.067904
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,20,0.145117,0.067485
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,21,0.156523,0.082473
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,22,0.156362,0.0822
+7c,Future Climate (7c),SMOIS_L0,m³ m⁻³,23,0.15618,0.081892
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,0,0.19197,0.070773
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,1,0.191993,0.070809
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,2,0.192013,0.07084
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,3,0.192031,0.070867
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,4,0.192047,0.070892
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,5,0.192063,0.070913
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,6,0.192076,0.070932
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,7,0.192065,0.070951
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,8,0.191971,0.070976
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,9,0.191792,0.071016
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,10,0.191548,0.071084
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,11,0.191271,0.071199
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,12,0.190987,0.071373
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,13,0.190712,0.071594
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,14,0.190443,0.07182
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,15,0.190178,0.072022
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,16,0.189926,0.072186
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,17,0.189704,0.072318
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,18,0.189536,0.072423
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,19,0.189434,0.072508
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,20,0.189424,0.072577
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,21,0.190127,0.072469
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,22,0.190155,0.072519
+7c,Future Climate (7c),SMOIS_L1,m³ m⁻³,23,0.190179,0.072562
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,0,0.176232,0.0312
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,1,0.176238,0.031202
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,2,0.176244,0.031203
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,3,0.17625,0.031205
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,4,0.176256,0.031206
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,5,0.176261,0.031208
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,6,0.176267,0.031209
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,7,0.17626,0.031213
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,8,0.176203,0.031226
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,9,0.176088,0.031252
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,10,0.175931,0.031289
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,11,0.175738,0.031335
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,12,0.175528,0.031387
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,13,0.175311,0.031444
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,14,0.175093,0.031502
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,15,0.174889,0.031558
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,16,0.174701,0.03161
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,17,0.174544,0.031654
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,18,0.174421,0.031686
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,19,0.174345,0.031706
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,20,0.174326,0.031714
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,21,0.174335,0.031718
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,22,0.174344,0.031721
+7c,Future Climate (7c),SMOIS_L2,m³ m⁻³,23,0.174354,0.031725
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,0,0.186167,0.028069
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,1,0.186169,0.02807
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,2,0.186171,0.02807
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,3,0.186172,0.028071
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,4,0.186173,0.028072
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,5,0.186175,0.028072
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,6,0.186177,0.028073
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,7,0.186178,0.028074
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,8,0.18618,0.028074
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,9,0.186181,0.028075
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,10,0.186182,0.028075
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,11,0.186184,0.028076
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,12,0.186185,0.028077
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,13,0.186187,0.028077
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,14,0.186188,0.028078
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,15,0.18619,0.028079
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,16,0.186191,0.028079
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,17,0.186193,0.02808
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,18,0.186194,0.028081
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,19,0.186195,0.028081
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,20,0.186197,0.028082
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,21,0.186198,0.028083
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,22,0.186199,0.028083
+7c,Future Climate (7c),SMOIS_L3,m³ m⁻³,23,0.186201,0.028084
+7c,Future Climate (7c),WSPD,m s⁻¹,0,1.196141,0.649106
+7c,Future Climate (7c),WSPD,m s⁻¹,1,1.154778,0.670194
+7c,Future Climate (7c),WSPD,m s⁻¹,2,1.147687,0.696227
+7c,Future Climate (7c),WSPD,m s⁻¹,3,1.114227,0.702655
+7c,Future Climate (7c),WSPD,m s⁻¹,4,1.085353,0.715575
+7c,Future Climate (7c),WSPD,m s⁻¹,5,1.065497,0.690509
+7c,Future Climate (7c),WSPD,m s⁻¹,6,1.087411,0.676545
+7c,Future Climate (7c),WSPD,m s⁻¹,7,1.178612,0.688828
+7c,Future Climate (7c),WSPD,m s⁻¹,8,1.362009,0.701551
+7c,Future Climate (7c),WSPD,m s⁻¹,9,1.643913,0.706105
+7c,Future Climate (7c),WSPD,m s⁻¹,10,2.055419,0.764256
+7c,Future Climate (7c),WSPD,m s⁻¹,11,2.647105,0.860816
+7c,Future Climate (7c),WSPD,m s⁻¹,12,3.198933,0.952795
+7c,Future Climate (7c),WSPD,m s⁻¹,13,3.714972,0.94659
+7c,Future Climate (7c),WSPD,m s⁻¹,14,4.050416,0.878922
+7c,Future Climate (7c),WSPD,m s⁻¹,15,4.143623,0.849973
+7c,Future Climate (7c),WSPD,m s⁻¹,16,4.004894,0.863354
+7c,Future Climate (7c),WSPD,m s⁻¹,17,3.819325,0.909118
+7c,Future Climate (7c),WSPD,m s⁻¹,18,3.461082,0.907071
+7c,Future Climate (7c),WSPD,m s⁻¹,19,3.020358,0.885824
+7c,Future Climate (7c),WSPD,m s⁻¹,20,2.438659,0.867875
+7c,Future Climate (7c),WSPD,m s⁻¹,21,1.889943,0.806627
+7c,Future Climate (7c),WSPD,m s⁻¹,22,1.612054,0.720604
+7c,Future Climate (7c),WSPD,m s⁻¹,23,1.37961,0.677116
+7c,Future Climate (7c),CLDFRA,–,0,0.001041,0.009315
+7c,Future Climate (7c),CLDFRA,–,1,0.00164,0.012449
+7c,Future Climate (7c),CLDFRA,–,2,0.002175,0.014939
+7c,Future Climate (7c),CLDFRA,–,3,0.002856,0.016596
+7c,Future Climate (7c),CLDFRA,–,4,0.003594,0.018512
+7c,Future Climate (7c),CLDFRA,–,5,0.005331,0.020818
+7c,Future Climate (7c),CLDFRA,–,6,0.004641,0.01911
+7c,Future Climate (7c),CLDFRA,–,7,0.003345,0.015382
+7c,Future Climate (7c),CLDFRA,–,8,0.001241,0.009369
+7c,Future Climate (7c),CLDFRA,–,9,0.001424,0.008698
+7c,Future Climate (7c),CLDFRA,–,10,0.000412,0.004252
+7c,Future Climate (7c),CLDFRA,–,11,1.3e-05,0.000506
+7c,Future Climate (7c),CLDFRA,–,12,1.1e-05,0.000715
+7c,Future Climate (7c),CLDFRA,–,13,7e-05,0.001535
+7c,Future Climate (7c),CLDFRA,–,14,7.7e-05,0.001667
+7c,Future Climate (7c),CLDFRA,–,15,5e-05,0.001155
+7c,Future Climate (7c),CLDFRA,–,16,1e-05,0.000769
+7c,Future Climate (7c),CLDFRA,–,17,3e-06,0.000238
+7c,Future Climate (7c),CLDFRA,–,18,0.0,0.0
+7c,Future Climate (7c),CLDFRA,–,19,1.8e-05,0.001127
+7c,Future Climate (7c),CLDFRA,–,20,0.000168,0.003493
+7c,Future Climate (7c),CLDFRA,–,21,0.000129,0.003308
+7c,Future Climate (7c),CLDFRA,–,22,0.000108,0.002782
+7c,Future Climate (7c),CLDFRA,–,23,0.000235,0.003697
+7c,Future Climate (7c),SWUPT,W m⁻²,0,0.0,0.0
+7c,Future Climate (7c),SWUPT,W m⁻²,1,0.0,0.0
+7c,Future Climate (7c),SWUPT,W m⁻²,2,0.0,0.0
+7c,Future Climate (7c),SWUPT,W m⁻²,3,0.0,0.0
+7c,Future Climate (7c),SWUPT,W m⁻²,4,0.0,0.0
+7c,Future Climate (7c),SWUPT,W m⁻²,5,0.0,0.0
+7c,Future Climate (7c),SWUPT,W m⁻²,6,10.244249,1.25388
+7c,Future Climate (7c),SWUPT,W m⁻²,7,63.894421,8.531263
+7c,Future Climate (7c),SWUPT,W m⁻²,8,100.395546,15.643788
+7c,Future Climate (7c),SWUPT,W m⁻²,9,130.013748,20.587164
+7c,Future Climate (7c),SWUPT,W m⁻²,10,153.738617,24.51615
+7c,Future Climate (7c),SWUPT,W m⁻²,11,171.646469,28.237131
+7c,Future Climate (7c),SWUPT,W m⁻²,12,181.958786,31.023426
+7c,Future Climate (7c),SWUPT,W m⁻²,13,184.532043,33.2864
+7c,Future Climate (7c),SWUPT,W m⁻²,14,181.363419,32.658043
+7c,Future Climate (7c),SWUPT,W m⁻²,15,170.315842,30.081125
+7c,Future Climate (7c),SWUPT,W m⁻²,16,157.168732,36.451584
+7c,Future Climate (7c),SWUPT,W m⁻²,17,142.456558,30.135189
+7c,Future Climate (7c),SWUPT,W m⁻²,18,113.056084,20.517433
+7c,Future Climate (7c),SWUPT,W m⁻²,19,66.462723,9.320017
+7c,Future Climate (7c),SWUPT,W m⁻²,20,4.360072,1.314819
+7c,Future Climate (7c),SWUPT,W m⁻²,21,0.0,0.0
+7c,Future Climate (7c),SWUPT,W m⁻²,22,0.0,0.0
+7c,Future Climate (7c),SWUPT,W m⁻²,23,0.0,0.0

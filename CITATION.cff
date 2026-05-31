@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+
+title: >
+  Code and processed data supporting Vahmani et al. (2026): Decomposition of
+  urban and environmental factors contributing to the July 2018 Los Angeles
+  heatwave
+abstract: >
+  Minimal reproducibility package for the main-text figures and core analysis
+  of Vahmani et al. (2026). Includes WRF post-processing code, factor-attribution
+  plotting modules, pre-computed statistical summaries, and spatial mask files.
+  Does not reproduce WRF simulations from scratch and does not include
+  supplementary figure scripts.
+
+authors:
+  - family-names: Vahmani
+    given-names: Pouya
+    orcid: "https://orcid.org/0000-0002-7388-5851"
+    affiliation: Lawrence Berkeley National Laboratory
+  # TODO: add remaining co-authors
+  # - family-names: LastName
+  #   given-names: FirstName
+  #   orcid: "https://orcid.org/0000-0000-0000-0000"
+  #   affiliation: Institution
+
+version: "0.1.0"
+date-released: "2026"
+license: BSD-2-Clause
+repository-code: "https://github.com/pvahmani/vahmani-etal_2026_urbanclimate"
+# TODO: update to IMMM-SFA org once transferred
+# repository-code: "https://github.com/IMMM-SFA/vahmani-etal_2026_urbanclimate"
+
+# TODO: add Zenodo DOI once archived
+# doi: "10.5281/zenodo.XXXXXXX"
+
+keywords:
+  - urban heat island
+  - WRF
+  - Los Angeles
+  - heatwave
+  - factor attribution
+  - Building Effect Parameterization
+  - urban climate
+
+# ── Manuscript reference ───────────────────────────────────────────────────
+references:
+  - type: article
+    title: >
+      Decomposition of urban and environmental factors contributing to the
+      July 2018 Los Angeles heatwave
+    authors:
+      - family-names: Vahmani
+        given-names: Pouya
+        orcid: "https://orcid.org/0000-0002-7388-5851"
+        affiliation: Lawrence Berkeley National Laboratory
+      # TODO: add remaining co-authors
+    year: 2026
+    journal: "TODO"
+    doi: "TODO"
